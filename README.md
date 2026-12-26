@@ -1,13 +1,31 @@
-# Archipiélago: prueba técnica 0.1.1
+# Archipiélago: versión de prueba 0.2.0
 
-### [Descargar para Windows (81 MB)](https://github.com/Smile0010/archipielago-descarga/raw/main/Archipielago-windows.zip)
+### [Descargar para Windows (100 MB)](https://github.com/Smile0010/archipielago-descarga/raw/main/Archipielago-windows.zip)
 
-Es una primera prueba de un juego de supervivencia: una isla, un kart, una balsa y pantalla dividida para dos. Todavía no tiene sonido, combate ni construcción.
+Es una versión de prueba de un juego de supervivencia: una pradera de 2 × 2 km para recorrer, juntar materiales, fabricar, cocinar, domesticar criaturas y construir casas. Tiene un kart, una balsa y pantalla dividida para dos. Todavía no tiene combate, jefes ni sonido.
+
+## Windows puede bloquearlo
+
+El juego no tiene firma digital, y Windows Defender marcó la versión 0.1.1 como caballo de Troya. Con esta puede pasar lo mismo, porque usa el mismo programa. Revisamos el contenido y creemos que es una falsa alarma, pero Microsoft todavía no lo confirmó.
+
+No desactives el antivirus. Si Defender lo bloquea, lo más prudente es esperar la respuesta de Microsoft. Mientras tanto ayuda mucho que nos pases el nombre exacto de la amenaza, que aparece en **Más información**.
+
+Para comprobar que bajaste el archivo original, este es su SHA-256. En PowerShell se calcula con `Get-FileHash Archipielago-windows.zip`:
+
+```
+5c68409ef12278c99f09873758c2f100c7c1feb66ca29b345176ac689a95bf4b
+```
+
+El `.exe` es el oficial de Godot 4.8 para juegos exportados, sin cambios. Su SHA-256:
+
+```
+582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb
+```
 
 ## Cómo abrirlo
 
 1. Bajá el zip y elegí **Extraer todo**. No lo abras desde adentro del zip.
-2. Abrí `Archipielago.exe`. Si Windows avisa que no conoce al autor, elegí **Más información** y **Ejecutar de todas formas**.
+2. Abrí `Archipielago.exe`. Como no está firmado, SmartScreen puede avisar que no conoce al autor. Eso es distinto de una alerta de virus: si confiás en quien te lo pasó, elegí **Más información** y **Ejecutar de todas formas**.
 3. Para jugar solo o de a dos en la misma PC no hace falta nada más. Para entrar a un servidor, escribí la dirección que te pasen.
 
 PC recomendada: Windows 10 u 11 de 64 bits, 8 GB de RAM y una placa como la RX 580 o mejor.
@@ -20,8 +38,13 @@ PC recomendada: Windows 10 u 11 de 64 bits, 8 GB de RAM y una placa como la RX 5
 | Correr | Mayús | R2 |
 | Saltar | Espacio | A |
 | Deslizarse | Ctrl | B |
-| Subir o bajar de un vehículo | E | X |
-| Saludar | G | Cruceta arriba |
+| Interactuar, juntar, subir o bajar de un vehículo | E | X |
+| Golpear, talar, picar | Clic izquierdo | R1 |
+| Escanear una criatura (mantener) | Clic derecho | L1 |
+| Mochila y fabricar | I | Select |
+| Mapa | M | Cruceta izquierda |
+| Construir | B | Cruceta arriba |
+| Saludar | G | Cruceta abajo |
 | Menú | Esc | Start |
 
 Los créditos y licencias están adentro del zip.
