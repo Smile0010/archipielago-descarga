@@ -1,7 +1,10 @@
-ARCHIPIÉLAGO, VERSIÓN 0.5.3
+ARCHIPIÉLAGO, VERSIÓN 0.5.4
 
 Descomprimí toda la carpeta y abrí Archipielago.exe. Si Windows avisa que no
 conoce al autor, elegí "Más información" y "Ejecutar de todas formas".
+
+Cuando hay una versión nueva, el menú muestra "Actualizar a la versión...". Las
+partidas y los ajustes quedan como están.
 
 Teclado: WASD mover, mouse mirar, Mayús correr, Espacio saltar, Ctrl deslizarte,
 E interactuar, R reparar vehículo, clic izquierdo golpear, clic derecho escanear, I mochila, M mapa,
