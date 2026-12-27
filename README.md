@@ -4,7 +4,7 @@
 
 Son unos 150 MB. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
 
-Es una versión de prueba de un juego de supervivencia: una pradera de 2 × 2 km para recorrer, juntar materiales, fabricar, cocinar, domesticar criaturas y construir casas. Hay cofres, un kart y una balsa, máquinas para hacer caminos y pantalla dividida para dos. Esta versión suma combate, un dungeon con su jefe, día y noche, sonido y estamina.
+Es una versión de prueba de un juego de supervivencia: una pradera de 2 × 2 km para recorrer, juntar materiales, fabricar, cocinar, domesticar criaturas y construir casas. Hay cofres, un kart y una balsa, máquinas para hacer caminos y pantalla dividida para dos. También tiene combate, un dungeon con su jefe, día y noche, criaturas nocturnas, tormentas, una guía de objetos y una pista para probar todos los vehículos, que se abre desde el menú.
 
 ## Windows puede bloquearlo
 
@@ -44,6 +44,8 @@ PC recomendada: Windows 10 u 11 de 64 bits, 8 GB de RAM y una placa como la RX 5
 | Golpear, talar, picar | Clic izquierdo | R1 |
 | Escanear una criatura (mantener) | Clic derecho | L1 |
 | Mochila y fabricar | I | Select |
+| Barra: herramientas, armas, comida y vendas | 1 a 9, o la rueda | Cruceta derecha mantenida y palanca derecha |
+| Guía de objetos y recetas | H | Select, y R1 hasta la guía |
 | Mapa | M | Cruceta izquierda |
 | Reparar un vehículo | R | Y |
 | Construir | B | Cruceta arriba |
