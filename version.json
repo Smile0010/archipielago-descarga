@@ -1,24 +1,29 @@
 {
   "formato": 1,
-  "version": "0.5.4",
-  "commit": "21663c7df38030a441f51ea97cb7e33ad8221323",
+  "version": "0.5.5",
+  "commit": "598adeabd0de12d9d8204ee9f4998f0f4fc584db",
   "huella": "078b90130a648d0e65bbb2ed0ca536c9e0d2155d00a72b772b731cfef9a426e3",
-  "novedades": "El juego avisa cuando hay una versión nueva y se actualiza desde el menú.",
+  "novedades": "Máquinas para tu base: molino, taladro, horno, sierra, bomba, cintas y huerta. Taller, puerto y hangar para pintar y mejorar los vehículos. Para jugar juntos, todos y el servidor tienen que pasar a esta versión.",
   "archivos": [
     {
       "nombre": "Archipielago.pck",
-      "bytes": 14632456,
-      "sha256": "7e132231301ae294f4a21ecd6ea528568bc252be48c3e7e5794b18e8231d87d7"
+      "bytes": 15603752,
+      "sha256": "28adc777d7bd529f0879a1063f22262f10ca992fc68171d45563a1c381e2e5b7"
     },
     {
       "nombre": "Archipielago-2.pck",
-      "bytes": 88090740,
-      "sha256": "72f32a85bdb051dd59a7ea351bf23da21e655490f6fc137554e2f599f243a2bf"
+      "bytes": 94349968,
+      "sha256": "c250497301bfb5851250172737bdb2dbee998085193fae52e1b86f1350b07a53"
     },
     {
       "nombre": "Archipielago-3.pck",
-      "bytes": 61156392,
-      "sha256": "4aab5787ff78014342aeb4d2b591fef03e2eaf1e58c935d55e27d70d56beb76e"
+      "bytes": 61603844,
+      "sha256": "e44973cad8b755ac1299626d3b303e7602adbe792b92b226fa79941751f40dc2"
     }
-  ]
+  ],
+  "servidor": {
+    "bytes": 9406444,
+    "sha256": "ccc21ad13c807fa5a84bf0218b78ca847dc50413f43bff6c5c2fa25f2eeb878c",
+    "motor": "4.8.0.stable"
+  }
 }
