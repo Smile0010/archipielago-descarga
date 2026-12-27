@@ -1,4 +1,4 @@
-ARCHIPIÉLAGO, VERSIÓN 0.5.2
+ARCHIPIÉLAGO, VERSIÓN 0.5.3
 
 Descomprimí toda la carpeta y abrí Archipielago.exe. Si Windows avisa que no
 conoce al autor, elegí "Más información" y "Ejecutar de todas formas".
@@ -21,6 +21,10 @@ Si queda poca, vas más lento hasta que descansás.
 
 El clima cambia: con tormenta eléctrica conviene estar bajo techo. De noche salen
 criaturas; el fuego y la luz ayudan. La guía (H) dice cómo se consigue cada cosa.
+
+Lejos del campamento hay cinco zonas de dragones: fuego, hielo, veneno, rayo y
+cristal. Son muy difíciles, mejor ir de a varios. Con lo que dejan se hacen armas
+y armaduras con poderes, y al final se puede criar uno y volarlo.
 
 Cofres, roperos, alacenas, barriles y puertas se abren con E (X en el joystick).
 Con la misma tecla se cierran las cortinas (desde adentro) y se apagan o prenden
