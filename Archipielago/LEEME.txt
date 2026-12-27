@@ -1,0 +1,40 @@
+ARCHIPIÉLAGO, VERSIÓN 0.5.0
+
+Descomprimí toda la carpeta y abrí Archipielago.exe. Si Windows avisa que no
+conoce al autor, elegí "Más información" y "Ejecutar de todas formas".
+
+Teclado: WASD mover, mouse mirar, Mayús correr, Espacio saltar, Ctrl deslizarte,
+E interactuar, R reparar vehículo, clic izquierdo golpear, clic derecho escanear, I mochila, M mapa,
+L bitácora, B construir, G saludar, Esc menú. Q cambiar de arma; con un arma en
+la mano, Ctrl esquiva.
+Joystick: palancas mover y mirar, A saltar, B deslizarte, X interactuar, Y reparar vehículo,
+R1 golpear, L1 escanear, Select mochila, cruceta izquierda mapa, R2 correr o
+acelerar, L2 marcha atrás, cruceta arriba construir, cruceta abajo saludar,
+Start menú.
+
+Para empezar: juntá helechos, piedras chicas y madera, y fabricá un hacha y un
+pico en la mochila. Con 4 bayas y una madera, junto a un fuego, cocinás un guiso.
+La partida se guarda sola. De noche se puede dormir en las camas.
+
+Correr gasta estamina, y pedalear el kart o remar la balsa también, muy de a poco.
+Si queda poca, vas más lento hasta que descansás.
+
+Cofres, roperos, alacenas, barriles y puertas se abren con E (X en el joystick).
+Con la misma tecla se cierran las cortinas (desde adentro) y se apagan o prenden
+la chimenea, la cocina, el fogón y las lámparas.
+En el campamento hay una cabaña y un cofre para probar.
+
+Para hacer caminos: fabricá en la mochila la abrecaminos, la niveladora y la
+hormigonera, y usalas en ese orden. Avanzá manteniendo el clic izquierdo (R1 en
+el joystick). La hormigonera gasta bolsas de concreto, que salen de piedra y
+arcilla.
+
+Para construir casas: apretá B, elegí Habitación y marcá dos esquinas. Gasta
+materiales de la mochila. Para probar sin juntar nada, prendé en Ajustes
+"Construir gratis en la partida local".
+
+Dos jugadores: con un joystick, uno juega con teclado y el otro con el joystick.
+Con dos joysticks, uno cada uno.
+
+"Prueba de rendimiento" recorre la Pradera en las tres calidades y te deja copiar
+el resultado.
