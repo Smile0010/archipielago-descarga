@@ -1,0 +1,24 @@
+{
+  "formato": 1,
+  "version": "0.5.4",
+  "commit": "21663c7df38030a441f51ea97cb7e33ad8221323",
+  "huella": "078b90130a648d0e65bbb2ed0ca536c9e0d2155d00a72b772b731cfef9a426e3",
+  "novedades": "El juego avisa cuando hay una versión nueva y se actualiza desde el menú.",
+  "archivos": [
+    {
+      "nombre": "Archipielago.pck",
+      "bytes": 14632456,
+      "sha256": "7e132231301ae294f4a21ecd6ea528568bc252be48c3e7e5794b18e8231d87d7"
+    },
+    {
+      "nombre": "Archipielago-2.pck",
+      "bytes": 88090740,
+      "sha256": "72f32a85bdb051dd59a7ea351bf23da21e655490f6fc137554e2f599f243a2bf"
+    },
+    {
+      "nombre": "Archipielago-3.pck",
+      "bytes": 61156392,
+      "sha256": "4aab5787ff78014342aeb4d2b591fef03e2eaf1e58c935d55e27d70d56beb76e"
+    }
+  ]
+}
