@@ -1,29 +1,39 @@
 {
   "formato": 1,
-  "version": "0.5.5",
-  "commit": "598adeabd0de12d9d8204ee9f4998f0f4fc584db",
+  "version": "0.5.6",
+  "commit": "b056bf13aefdea7bedff401a732bb49fb2b4229d",
   "huella": "078b90130a648d0e65bbb2ed0ca536c9e0d2155d00a72b772b731cfef9a426e3",
-  "novedades": "Máquinas para tu base: molino, taladro, horno, sierra, bomba, cintas y huerta. Taller, puerto y hangar para pintar y mejorar los vehículos. Para jugar juntos, todos y el servidor tienen que pasar a esta versión.",
+  "novedades": "Tribus y alianzas, duelos y arena. La Costa hundida, con buggy, velero y globo. Agacharse, y ataques nuevos de los dragones. Para jugar juntos, todos y el servidor tienen que pasar a esta versión.",
   "archivos": [
     {
       "nombre": "Archipielago.pck",
-      "bytes": 15603752,
-      "sha256": "28adc777d7bd529f0879a1063f22262f10ca992fc68171d45563a1c381e2e5b7"
+      "bytes": 8060852,
+      "sha256": "a995dc599894dcd44d3c69c24ac4e151ef09b1a3fc7648b89c0bf24c61de3ec5"
     },
     {
       "nombre": "Archipielago-2.pck",
-      "bytes": 94349968,
-      "sha256": "c250497301bfb5851250172737bdb2dbee998085193fae52e1b86f1350b07a53"
+      "bytes": 94370640,
+      "sha256": "4ab06e2369bc022f4d5eee191572db17f6e9ec9361508e61b11014f3c24caed6"
     },
     {
       "nombre": "Archipielago-3.pck",
-      "bytes": 61603844,
-      "sha256": "e44973cad8b755ac1299626d3b303e7602adbe792b92b226fa79941751f40dc2"
+      "bytes": 67482784,
+      "sha256": "88c7857941d5abdc5f1db3b844ef10d6aefba02ab6c862d8697e8af4b8233ccc"
+    },
+    {
+      "nombre": "Archipielago-4.pck",
+      "bytes": 23526508,
+      "sha256": "1a974f7918062a8e4ab42a6fe2fa412cb0f66daa8b97f15603d82d9d3fd3d7ed"
+    },
+    {
+      "nombre": "Archipielago-5.pck",
+      "bytes": 39937380,
+      "sha256": "81edecc57d31da856399d84b390623fe95420c3b87c3ad6b83ff71c3d3c2ae0b"
     }
   ],
   "servidor": {
-    "bytes": 9406444,
-    "sha256": "ccc21ad13c807fa5a84bf0218b78ca847dc50413f43bff6c5c2fa25f2eeb878c",
+    "bytes": 41758132,
+    "sha256": "5b6bc42c2b470ba949576a8d109d20bb6353176fdb5ab157c80214787adfdf81",
     "motor": "4.8.0.stable"
   }
 }
