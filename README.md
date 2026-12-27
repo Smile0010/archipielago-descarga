@@ -1,8 +1,8 @@
-# Archipiélago: versión de prueba 0.2.0
+# Archipiélago: versión de prueba 0.4.1
 
-### [Descargar para Windows (100 MB)](https://github.com/Smile0010/archipielago-descarga/raw/main/Archipielago-windows.zip)
+### [Descargar para Windows (102 MB)](https://github.com/Smile0010/archipielago-descarga/raw/main/Archipielago-windows.zip)
 
-Es una versión de prueba de un juego de supervivencia: una pradera de 2 × 2 km para recorrer, juntar materiales, fabricar, cocinar, domesticar criaturas y construir casas. Tiene un kart, una balsa y pantalla dividida para dos. Todavía no tiene combate, jefes ni sonido.
+Es una versión de prueba de un juego de supervivencia: una pradera de 2 × 2 km para recorrer, juntar materiales, fabricar, cocinar, domesticar criaturas y construir casas. También hay cofres, un kart y una balsa que se dañan y se reparan, máquinas para hacer caminos y pantalla dividida para dos. Todavía no tiene combate, jefes ni sonido.
 
 ## Windows puede bloquearlo
 
@@ -13,7 +13,7 @@ No desactives el antivirus. Si Defender lo bloquea, lo más prudente es esperar 
 Para comprobar que bajaste el archivo original, este es su SHA-256. En PowerShell se calcula con `Get-FileHash Archipielago-windows.zip`:
 
 ```
-5c68409ef12278c99f09873758c2f100c7c1feb66ca29b345176ac689a95bf4b
+4973e028ad40f602bd850d5be562d3589c5754313c2b4fb8e2e4a70d3602681c
 ```
 
 El `.exe` es el oficial de Godot 4.8 para juegos exportados, sin cambios. Su SHA-256:
@@ -23,6 +23,8 @@ El `.exe` es el oficial de Godot 4.8 para juegos exportados, sin cambios. Su SHA
 ```
 
 ## Cómo abrirlo
+
+Si ya tenías una versión anterior, extraé esta en una carpeta nueva y borrá la otra. Para jugar en un servidor, todos tienen que usar la misma versión.
 
 1. Bajá el zip y elegí **Extraer todo**. No lo abras desde adentro del zip.
 2. Abrí `Archipielago.exe`. Como no está firmado, SmartScreen puede avisar que no conoce al autor. Eso es distinto de una alerta de virus: si confiás en quien te lo pasó, elegí **Más información** y **Ejecutar de todas formas**.
@@ -38,11 +40,12 @@ PC recomendada: Windows 10 u 11 de 64 bits, 8 GB de RAM y una placa como la RX 5
 | Correr | Mayús | R2 |
 | Saltar | Espacio | A |
 | Deslizarse | Ctrl | B |
-| Interactuar, juntar, subir o bajar de un vehículo | E | X |
+| Interactuar, juntar, abrir puertas y cofres, subir o bajar de un vehículo | E | X |
 | Golpear, talar, picar | Clic izquierdo | R1 |
 | Escanear una criatura (mantener) | Clic derecho | L1 |
 | Mochila y fabricar | I | Select |
 | Mapa | M | Cruceta izquierda |
+| Reparar un vehículo | R | Y |
 | Construir | B | Cruceta arriba |
 | Saludar | G | Cruceta abajo |
 | Menú | Esc | Start |
