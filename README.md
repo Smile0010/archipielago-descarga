@@ -1,4 +1,4 @@
-# Archipiélago: versión de prueba 0.5.1
+# Archipiélago: versión de prueba 0.5.2
 
 ### [Descargar para Windows](https://github.com/Smile0010/archipielago-descarga/archive/refs/heads/main.zip)
 
@@ -17,8 +17,8 @@ Para comprobar que los archivos son los originales, estos son sus SHA-256. En Po
 | Archivo | SHA-256 |
 |---|---|
 | `Archipielago.exe` | `582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb` |
-| `Archipielago.pck` | `8ff35079e344caadfc29c4f19728e9aa3838bbf6c80e43fdd8e2193239645378` |
-| `Archipielago-2.pck` | `ab546e1d68c67585f326b22806c499f4463854d6a594858dee5cc1589b8c1d89` |
+| `Archipielago.pck` | `4710103347b43201ed7dc6a079e72755fe0bf14e2b0620173b3a58feac35ed2a` |
+| `Archipielago-2.pck` | `ca8506b93ca6600512437a6d92f2b56cc96fc74c2814bf1408b425a7327f49fc` |
 
 El `.exe` es el oficial de Godot 4.8 para juegos exportados, sin cambios.
 
