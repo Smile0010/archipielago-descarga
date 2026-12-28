@@ -1,44 +1,54 @@
 {
   "formato": 1,
-  "version": "0.5.11",
-  "commit": "326ed71df859eb7d6cec02013510a5b4a129ff5d",
+  "version": "0.5.12",
+  "commit": "d8907b8f6142d5475b763fdbe721f9465da7f48c",
   "huella": "078b90130a648d0e65bbb2ed0ca536c9e0d2155d00a72b772b731cfef9a426e3",
-  "novedades": "Islas repartidas de nuevo, una isla flotante, pueblos, pesca, caza y cocina, mapas del tesoro, piratas, carreras, crías de mascotas y dragones, parkour y menos trabones. La primera entrada después de actualizar puede tardar un par de minutos. Para jugar juntos, todos y el servidor tienen que pasar a esta versión.",
+  "novedades": "Olas gigantes y surf, el Faro Alto con un jefe nuevo, titanio, perros y gatos, halcones, mutaciones y el Terror Negro, vehículos con choque de verdad y personajes, jefes, piratas y criaturas con aspecto nuevo. Corrige que el juego se cerrara solo al cargar y que la primera entrada te dejara afuera de tu partida. Para jugar juntos, todos y el servidor tienen que pasar a esta versión.",
   "archivos": [
     {
       "nombre": "Archipielago.pck",
-      "bytes": 10521332,
-      "sha256": "f5e2ef9574c4faf870247f292f1b523462add6010268d8c5188c0fb681125344"
+      "bytes": 11766048,
+      "sha256": "96e05a0b08c963f023ee80750c64c7434119aabbb949b34f9d0d2a1c940c1781"
     },
     {
       "nombre": "Archipielago-2.pck",
-      "bytes": 69504412,
-      "sha256": "16da193452b156ed2b33ebd400e1ecad9fbe572141c37f417b9fe97409885352"
+      "bytes": 75447936,
+      "sha256": "4de2ab549c8c23f16be29a9089ae4304a337a2f669c694bea64d3fb78abd04dc"
     },
     {
       "nombre": "Archipielago-3.pck",
-      "bytes": 84671924,
-      "sha256": "049d67f37def2ee71994c3362e3470f694c0b1c1e36b55eb0838f8d7b0d60164"
+      "bytes": 88319032,
+      "sha256": "d4bbd1e94dc342a3841da9e271ed3efa10746a89f1c860619026fd5d0d40cca6"
     },
     {
       "nombre": "Archipielago-4.pck",
-      "bytes": 36925188,
-      "sha256": "40c471b1f1aff42ba3a421e1d580be0f92b4d8795741ea933d81c26f1dd9e4ce"
+      "bytes": 39363360,
+      "sha256": "63904b15189047c4179581282ba3513f11e9c4d0aa6bce7f5cb2d0aef7f3b0c3"
     },
     {
       "nombre": "Archipielago-5.pck",
-      "bytes": 77624036,
-      "sha256": "fc753ba70126da5f0d86ea4243f7763af8f2098801c10259a5b1a0f5a38ec221"
+      "bytes": 77626724,
+      "sha256": "29fadb3ad21519779473f7f68ee042e747565192b9999117dc3aa3f8192f28ba"
     },
     {
       "nombre": "Archipielago-6.pck",
-      "bytes": 76009828,
-      "sha256": "9ec572e73b6be321b30098eb3db2b44c9bf5c4a513a09066da76bb8839a6d108"
+      "bytes": 84749984,
+      "sha256": "1027acf4fc7d386066275520a85f7a9f63090f1b15c166b83b5ec14929567862"
+    },
+    {
+      "nombre": "Archipielago-7.pck",
+      "bytes": 53486576,
+      "sha256": "000cfeb8913e46c4c97dce1623592e819d3dd701a81ec56ba4c1fc283ab779b8"
+    },
+    {
+      "nombre": "Archipielago-8.pck",
+      "bytes": 77087196,
+      "sha256": "f61b091686f1e2684b749a3783222da870dde72c644590eba7c021a453c8b395"
     }
   ],
   "servidor": {
-    "bytes": 81726976,
-    "sha256": "8ead328983a3712d69f4947cc170eeebeec934c0d01ad81d26e887e501ed51d5",
+    "bytes": 82134676,
+    "sha256": "5e8fdcec05890930e3b905a0b726e823098d3b41ea26f3c081d594d34dae7d42",
     "motor": "4.8.0.stable"
   }
 }
