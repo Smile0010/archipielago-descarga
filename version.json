@@ -3,7 +3,7 @@
   "version": "0.5.9",
   "commit": "954628845b81808cfaaff8a9786358b2a674a781",
   "huella": "078b90130a648d0e65bbb2ed0ca536c9e0d2155d00a72b772b731cfef9a426e3",
-  "novedades": "Neblina en el mapa, animaciones nuevas, jefes con más de una forma de pelear y el Faro de Marea más fluido en calidad baja.",
+  "novedades": "Neblina en el mapa, animaciones nuevas, jefes con más de una forma de pelear y el Faro de Marea más fluido en calidad baja. Para jugar juntos, todos y el servidor tienen que pasar a esta versión.",
   "archivos": [
     {
       "nombre": "Archipielago.pck",
