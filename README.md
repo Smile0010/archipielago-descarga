@@ -1,18 +1,30 @@
-# Archipiélago: versión de prueba 0.5.10
+# Archipiélago: versión de prueba 0.5.11
 
 ### [Descargar para Windows](https://github.com/Smile0010/archipielago-descarga/archive/refs/heads/main.zip)
 
-Son unos 345 MB. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
+Son unos 358 MB. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
 
 Es una versión de prueba de un juego de supervivencia: una pradera, una costa hundida y un desierto de vidrio para recorrer, juntar materiales, fabricar, cocinar, domesticar criaturas y construir casas. Hay cofres, un kart y una balsa, máquinas para hacer caminos y pantalla dividida para dos. También tiene combate, un dungeon con su jefe, día y noche, criaturas nocturnas, tormentas, una guía de objetos y una pista para probar todos los vehículos, que se abre desde el menú.
 
-**Lo nuevo en la 0.5.10:**
+**Lo nuevo en la 0.5.11:**
 
-- **El Bosque Hondo:** una dimensión nueva, con plantas que se prenden cerca de la gente, criaturas propias y un lugar para descubrir con su jefa, la Madre Raíz.
+- **El mapa, repartido de nuevo:** las islas están mejor distribuidas en el mar, y hay una isla flotante para descubrir.
+- **Pueblos** con gente, comercio y encargos.
+- **Pesca y caza**, y una cocina con platos que dan efectos.
+- **Mapas del tesoro, piratas en el mar y carreras** con récords.
+- **Crías** de mascotas y dragones, y un dragón de fuego con aspecto nuevo.
+- **Parkour:** saltar vallas, rodar al caer y encadenar cornisas, con animaciones nuevas.
+- **La E, o la X del joystick, usa solo lo que estás mirando.** Entre dos cosas, elige la que tenés más de frente.
+- **Menos trabones** al llegar por primera vez a los faros y al Bosque Hondo. A cambio, la primera entrada a la partida después de actualizar puede tardar un par de minutos. Pasa una sola vez.
+- **Las marcas que pone la guía en el mapa** ahora se pueden borrar.
 
-**Para actualizar:** si tenés la 0.5.4 o una posterior, abrí el juego y tocá **Actualizar a la versión 0.5.10**, arriba a la derecha del menú. Baja unos 322 MB. Las versiones anteriores a la 0.5.4 no traen ese botón: bajá el zip. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
+Tus partidas anteriores se abren igual: se convierten solas y queda una copia al lado. Una partida ya convertida no se abre con la 0.5.10.
+
+**Para actualizar:** si tenés la 0.5.4 o una posterior, abrí el juego y tocá **Actualizar a la versión 0.5.11**, arriba a la derecha del menú. Baja unos 339 MB. Las versiones anteriores a la 0.5.4 no traen ese botón: bajá el zip. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
 
 **La primera vez que entrás a la isla** puede tardar varios segundos con el cartel "Entrando a la isla…". Es normal.
+
+**De la 0.5.10:** el Bosque Hondo, una dimensión con plantas que se prenden cerca de la gente, criaturas propias y la Madre Raíz. Se entra desde el Faro de Marea, después de vencer a la Campanera Ahogada.
 
 **De la 0.5.9:** animaciones nuevas para enemigos y mascotas, el mapa con neblina que se descubre al recorrerlo o al encender los faros, jefes con más de una forma de pelear y el Faro de Marea más fluido en calidad baja.
 
@@ -37,12 +49,12 @@ Para comprobar que los archivos son los originales, estos son sus SHA-256. En Po
 | Archivo | SHA-256 |
 |---|---|
 | `Archipielago.exe` | `582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb` |
-| `Archipielago.pck` | `a0514e682bf1c7935dd31a079d0da7405c8997789fdcd0a8f1ab6c3126dbc92f` |
-| `Archipielago-2.pck` | `f91fd31ba48b457fb0c3e1bb38f4e684203b0244acd8ffc1315af040bf984aef` |
-| `Archipielago-3.pck` | `54774dd61b1a1b5064117abf0c0dcda02f9ed15945dc314a930ff7259ee0d134` |
-| `Archipielago-4.pck` | `680704905c1646aecb1b3baafe439ff726150270c6407d7bd254a232b57ed794` |
-| `Archipielago-5.pck` | `3c9c4ecd06f8052ea8fcab4ba55ac745ef47b910135cde9206df0bcc5d4b1cd5` |
-| `Archipielago-6.pck` | `0d878456d2d662f2dffc0e03a48ee901f1dfb8704d547e4f6f836f020efdd673` |
+| `Archipielago.pck` | `f5e2ef9574c4faf870247f292f1b523462add6010268d8c5188c0fb681125344` |
+| `Archipielago-2.pck` | `16da193452b156ed2b33ebd400e1ecad9fbe572141c37f417b9fe97409885352` |
+| `Archipielago-3.pck` | `049d67f37def2ee71994c3362e3470f694c0b1c1e36b55eb0838f8d7b0d60164` |
+| `Archipielago-4.pck` | `40c471b1f1aff42ba3a421e1d580be0f92b4d8795741ea933d81c26f1dd9e4ce` |
+| `Archipielago-5.pck` | `fc753ba70126da5f0d86ea4243f7763af8f2098801c10259a5b1a0f5a38ec221` |
+| `Archipielago-6.pck` | `9ec572e73b6be321b30098eb3db2b44c9bf5c4a513a09066da76bb8839a6d108` |
 
 El `.exe` es el oficial de Godot 4.8 para juegos exportados, sin cambios.
 

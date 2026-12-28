@@ -8,8 +8,10 @@
 | Texturas de terreno, madera, tela, metal, agua, nubes | Generadas con `arte/texturas.py` | Propias |
 | Efectos y ambientes (`assets/sonidos/`, menos `musica_*`) | Generados con `arte/sonidos.py`, `arte/sonidos_clima.py`, `arte/sonidos_maquinas.py` y `arte/sonidos_desierto.py`. Una parte sale de cuentas y otra de grabaciones que rearma [earshot](https://github.com/Leonxlnx/earshot) | Propios; las grabaciones son CC0 (lista en `arte/grabaciones.md`) y earshot es MIT, © 2026 Leon Lin, no va dentro del juego |
 | Música (`assets/sonidos/musica_*`) | Compuesta en `arte/musica.py`, tocada con los instrumentos de FluidR3 GM (paquete `fluid-soundfont-gm` de Ubuntu) | Composición propia; instrumentos MIT |
+| Dragón de fuego y sus texturas (`assets/modelos/dragones/fuego_*`, `dragon_fuego_*`) | Modelo hecho con inteligencia artificial en Tripo Studio, con la cuenta paga de Lucas, a partir de una imagen generada en Canva. Huesos, edades y silla con `arte/dragon_ia.py` | Los términos de Tripo dan los derechos de uso comercial a quien paga |
 | Mochila | Generada con `arte/personas.py` | Propia |
 | Cuerpos, ropa, calzado, pelo, ojos, cejas y sus texturas (`assets/modelos/persona*`) | MakeHuman 1.3.0, paquetes oficiales `makehuman-community*` del PPA `makehuman-official/makehuman-community` | CC0. Cada material dice "explicitly released as CC0 in september 2020" y cada prenda trae `license CC0`; `arte/mh.py` lo comprueba al leerla. Texto en `LICENSE.ASSETS.md` de github.com/makehumancommunity/makehuman |
+| Animaciones de caminar, correr, saltar, rodar, deslizarse y otras (`assets/clips.bin`) | [Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html) 1 y 2, versión Standard, de Quaternius, pasadas a nuestro esqueleto con `arte/clips.gd` | CC0 |
 | Letra de los números de daño (`assets/fuentes/lilita_one.ttf`) | Lilita One, de Juan Montoreano, bajada de Google Fonts | SIL Open Font License 1.1, texto en `assets/fuentes/lilita_one_licencia.txt` |
 
 El texto de la licencia de Godot (MIT) está en https://godotengine.org/license.
