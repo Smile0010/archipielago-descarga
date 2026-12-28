@@ -1,44 +1,44 @@
 {
   "formato": 1,
-  "version": "0.5.9",
-  "commit": "954628845b81808cfaaff8a9786358b2a674a781",
+  "version": "0.5.10",
+  "commit": "d82256b4c7c9da42b5f8c1c002d8f308cb2211ea",
   "huella": "078b90130a648d0e65bbb2ed0ca536c9e0d2155d00a72b772b731cfef9a426e3",
-  "novedades": "Neblina en el mapa, animaciones nuevas, jefes con más de una forma de pelear y el Faro de Marea más fluido en calidad baja. Para jugar juntos, todos y el servidor tienen que pasar a esta versión.",
+  "novedades": "El Bosque Hondo: una dimensión nueva, con plantas que se prenden cerca de la gente, criaturas propias y la Madre Raíz. Para jugar juntos, todos y el servidor tienen que pasar a esta versión.",
   "archivos": [
     {
       "nombre": "Archipielago.pck",
-      "bytes": 9009924,
-      "sha256": "7dc7563e6dcbf46a751c24c64fc8419042c426ee1eb4c7cdea6eee5333a2541e"
+      "bytes": 9314560,
+      "sha256": "a0514e682bf1c7935dd31a079d0da7405c8997789fdcd0a8f1ab6c3126dbc92f"
     },
     {
       "nombre": "Archipielago-2.pck",
-      "bytes": 65647508,
-      "sha256": "dddd37fa6ee60b343cce88fb833968a39090b8615ffee5724274eb38cca654b3"
+      "bytes": 68907116,
+      "sha256": "f91fd31ba48b457fb0c3e1bb38f4e684203b0244acd8ffc1315af040bf984aef"
     },
     {
       "nombre": "Archipielago-3.pck",
-      "bytes": 72596532,
-      "sha256": "8c761e0b5f7e39e87eb6ccb382c17f8059b2a92615bbcec3cf84debf160cf774"
+      "bytes": 73443780,
+      "sha256": "54774dd61b1a1b5064117abf0c0dcda02f9ed15945dc314a930ff7259ee0d134"
     },
     {
       "nombre": "Archipielago-4.pck",
-      "bytes": 34223100,
-      "sha256": "40a83484a2d1e45596d8075a829baa7b0fa02060bfe7b15066bacaf97d7d535d"
+      "bytes": 35919392,
+      "sha256": "680704905c1646aecb1b3baafe439ff726150270c6407d7bd254a232b57ed794"
     },
     {
       "nombre": "Archipielago-5.pck",
-      "bytes": 67932712,
-      "sha256": "836711dccadb90b25d39d9d9357c48c0a2370072695d4f8cf8493f4583d158d1"
+      "bytes": 77539096,
+      "sha256": "3c9c4ecd06f8052ea8fcab4ba55ac745ef47b910135cde9206df0bcc5d4b1cd5"
     },
     {
       "nombre": "Archipielago-6.pck",
-      "bytes": 58631692,
-      "sha256": "cca69a83bf2dfea3780aff4bc8bb0bfc1467e001550f2a9e1ed9eace7e2e4f6e"
+      "bytes": 72168360,
+      "sha256": "0d878456d2d662f2dffc0e03a48ee901f1dfb8704d547e4f6f836f020efdd673"
     }
   ],
   "servidor": {
-    "bytes": 70607104,
-    "sha256": "060aa8f21f44dab09ccb23f9e7be103af3f40bd6c5ffe684a6b5b10760d602e5",
+    "bytes": 80481652,
+    "sha256": "8bebf2ec4fff5001777331165ae94d86dfedfedf7e91c96c1501052fc1211a35",
     "motor": "4.8.0.stable"
   }
 }
