@@ -1,4 +1,4 @@
-# Archipiélago: versión de prueba 0.5.8
+# Archipiélago: versión de prueba 0.5.9
 
 ### [Descargar para Windows](https://github.com/Smile0010/archipielago-descarga/archive/refs/heads/main.zip)
 
@@ -6,20 +6,18 @@ Son unos 316 MB. Es un solo zip, con el juego en la carpeta `Archipielago`. GitH
 
 Es una versión de prueba de un juego de supervivencia: una pradera, una costa hundida y un desierto de vidrio para recorrer, juntar materiales, fabricar, cocinar, domesticar criaturas y construir casas. Hay cofres, un kart y una balsa, máquinas para hacer caminos y pantalla dividida para dos. También tiene combate, un dungeon con su jefe, día y noche, criaturas nocturnas, tormentas, una guía de objetos y una pista para probar todos los vehículos, que se abre desde el menú.
 
-**Lo nuevo en la 0.5.8:**
+**Lo nuevo en la 0.5.9:**
 
-- **El Faro de Marea**, en la Costa hundida: un dungeon que se recorre en parte buceando, con su jefa, la Campanera Ahogada.
-- **Máquinas para los materiales básicos:** la hachadora saca madera, la segadora saca fibra o cosecha la huerta, la excavadora saca arcilla, arena o sal, y el taladro ahora también saca piedra.
-- **Paredes de piedra y cobre** para las casas.
-- **Compartir tu partida:** abrila a otras PC desde el menú, con contraseña si querés, y cerrala cuando quieras. En la misma red aparece sola en la lista. Por internet depende de tu router; el menú te dice si se pudo.
-- **Metralleta y rifle de francotirador**, con balas que se fabrican. Se recargan con R, o Y en el joystick.
-- **Cornisas:** saltando contra una pared, el personaje se agarra del borde y puede subir.
-- **Caídas:** un golpe muy fuerte o una caída alta te tiran al piso, y te levantás solo.
-- **Barra de vida nueva** para las criaturas, con su cara y su nombre.
+- **Animaciones nuevas** para los enemigos y las mascotas.
+- **El mapa con neblina:** se descubre al recorrerlo, y encender el faro de cada isla la muestra entera. Ahora es un solo mapa, con el mar continuo entre las islas.
+- **Jefes con estrategias nuevas:** cada uno tiene más de una forma de pelear.
+- **El Faro de Marea en calidad baja** usa menos luces, para que vaya más fluido en PC modestas.
 
-**Para actualizar:** si tenés la 0.5.4 o una posterior, abrí el juego y tocá **Actualizar a la versión 0.5.8**, arriba a la derecha del menú. Baja unos 295 MB. Las versiones anteriores a la 0.5.4 no traen ese botón: bajá el zip. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
+**Para actualizar:** si tenés la 0.5.4 o una posterior, abrí el juego y tocá **Actualizar a la versión 0.5.9**, arriba a la derecha del menú. Baja unos 294 MB. Las versiones anteriores a la 0.5.4 no traen ese botón: bajá el zip. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
 
 **La primera vez que entrás a la isla** puede tardar varios segundos con el cartel "Entrando a la isla…". Es normal.
+
+**De la 0.5.8:** el Faro de Marea con la Campanera Ahogada, máquinas para los materiales básicos, paredes de piedra y cobre, compartir tu partida desde el menú, metralleta y rifle de francotirador, cornisas, caídas y la barra de vida nueva de las criaturas.
 
 **De la 0.5.7:** buceo y ciudad hundida (Ctrl baja y Espacio sube, con 25 segundos de aire), criaturas de la Costa, el Desierto de vidrio con el Faro de Vidrio y la Reina Espejo, camioneta, lancha y avioneta, un índice que junta lo de todos los cofres y viajes entre faros encendidos.
 
@@ -40,12 +38,12 @@ Para comprobar que los archivos son los originales, estos son sus SHA-256. En Po
 | Archivo | SHA-256 |
 |---|---|
 | `Archipielago.exe` | `582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb` |
-| `Archipielago.pck` | `fcde9e0d325fb94b518d6a822d543b69702abb882e998e8e83624544fff2d4dc` |
-| `Archipielago-2.pck` | `f7f9b772e05d57b6ea48504ced23df04494d8e9eebb37b949bb3129030389cba` |
-| `Archipielago-3.pck` | `1b64db5d07cd6bd52d06268ba07c3098ad1ef5ed453b6a595b4678ff9aaaf2ae` |
+| `Archipielago.pck` | `7dc7563e6dcbf46a751c24c64fc8419042c426ee1eb4c7cdea6eee5333a2541e` |
+| `Archipielago-2.pck` | `dddd37fa6ee60b343cce88fb833968a39090b8615ffee5724274eb38cca654b3` |
+| `Archipielago-3.pck` | `8c761e0b5f7e39e87eb6ccb382c17f8059b2a92615bbcec3cf84debf160cf774` |
 | `Archipielago-4.pck` | `40a83484a2d1e45596d8075a829baa7b0fa02060bfe7b15066bacaf97d7d535d` |
 | `Archipielago-5.pck` | `836711dccadb90b25d39d9d9357c48c0a2370072695d4f8cf8493f4583d158d1` |
-| `Archipielago-6.pck` | `a4f58c6b7b3cdd74a2230a78eca4649a07444c718e1a25786fff7bb145b64b5f` |
+| `Archipielago-6.pck` | `cca69a83bf2dfea3780aff4bc8bb0bfc1467e001550f2a9e1ed9eace7e2e4f6e` |
 
 El `.exe` es el oficial de Godot 4.8 para juegos exportados, sin cambios.
 
