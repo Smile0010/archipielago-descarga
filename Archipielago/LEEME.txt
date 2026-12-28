@@ -1,10 +1,13 @@
-ARCHIPIÉLAGO, VERSIÓN 0.5.7
+ARCHIPIÉLAGO, VERSIÓN 0.5.8
 
 Descomprimí toda la carpeta y abrí Archipielago.exe. Si Windows avisa que no
 conoce al autor, elegí "Más información" y "Ejecutar de todas formas".
 
 Cuando hay una versión nueva, el menú muestra "Actualizar a la versión...". Las
 partidas y los ajustes quedan como están.
+
+Para jugar con amigos en tu partida: "Compartir mi partida con amigos" en el menú, o
+Esc y "Compartir partida". Ellos entran con "Entrar a la partida de un amigo".
 
 Teclado: WASD mover, mouse mirar, Mayús correr, Espacio saltar, Ctrl deslizarte, C agacharte,
 E interactuar, R reparar vehículo, clic izquierdo golpear, clic derecho escanear, I mochila, M mapa,

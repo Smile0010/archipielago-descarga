@@ -1,24 +1,27 @@
-# Archipiélago: versión de prueba 0.5.7
+# Archipiélago: versión de prueba 0.5.8
 
 ### [Descargar para Windows](https://github.com/Smile0010/archipielago-descarga/archive/refs/heads/main.zip)
 
-Son unos 300 MB. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
+Son unos 316 MB. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
 
 Es una versión de prueba de un juego de supervivencia: una pradera, una costa hundida y un desierto de vidrio para recorrer, juntar materiales, fabricar, cocinar, domesticar criaturas y construir casas. Hay cofres, un kart y una balsa, máquinas para hacer caminos y pantalla dividida para dos. También tiene combate, un dungeon con su jefe, día y noche, criaturas nocturnas, tormentas, una guía de objetos y una pista para probar todos los vehículos, que se abre desde el menú.
 
-**Lo nuevo en la 0.5.7:**
+**Lo nuevo en la 0.5.8:**
 
-- **Buceo y ciudad hundida**, en la Costa. Ctrl baja y Espacio sube. El aire dura 25 segundos, y abajo hay más cobre.
-- **Criaturas de la Costa:** cangrejo yunque, manta farol, morena, yacarés en el manglar y los que escucharon la campana.
-- **El Desierto de vidrio**, una región nueva al noreste, con hierro, seis criaturas para domesticar y el **Faro de Vidrio**, un dungeon con su jefa, la Reina Espejo.
-- **Camioneta, lancha y avioneta.**
-- **Índice de cofres:** junta lo de todos los muebles de la base, para buscar, sacar y guardar desde un solo lugar.
-- **Viajes entre faros**, cuando los dos están encendidos.
-- **Arreglos:** los enemigos ya lastiman a quien va en un vehículo, y ya no hay un lugar seguro pegado a los dragones ni girando alrededor del jefe del faro.
+- **El Faro de Marea**, en la Costa hundida: un dungeon que se recorre en parte buceando, con su jefa, la Campanera Ahogada.
+- **Máquinas para los materiales básicos:** la hachadora saca madera, la segadora saca fibra o cosecha la huerta, la excavadora saca arcilla, arena o sal, y el taladro ahora también saca piedra.
+- **Paredes de piedra y cobre** para las casas.
+- **Compartir tu partida:** abrila a otras PC desde el menú, con contraseña si querés, y cerrala cuando quieras. En la misma red aparece sola en la lista. Por internet depende de tu router; el menú te dice si se pudo.
+- **Metralleta y rifle de francotirador**, con balas que se fabrican. Se recargan con R, o Y en el joystick.
+- **Cornisas:** saltando contra una pared, el personaje se agarra del borde y puede subir.
+- **Caídas:** un golpe muy fuerte o una caída alta te tiran al piso, y te levantás solo.
+- **Barra de vida nueva** para las criaturas, con su cara y su nombre.
 
-**Para actualizar:** si tenés la 0.5.4 o una posterior, abrí el juego y tocá **Actualizar a la versión 0.5.7**, arriba a la derecha del menú. Baja unos 280 MB. Las versiones anteriores a la 0.5.4 no traen ese botón: bajá el zip. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
+**Para actualizar:** si tenés la 0.5.4 o una posterior, abrí el juego y tocá **Actualizar a la versión 0.5.8**, arriba a la derecha del menú. Baja unos 295 MB. Las versiones anteriores a la 0.5.4 no traen ese botón: bajá el zip. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
 
 **La primera vez que entrás a la isla** puede tardar varios segundos con el cartel "Entrando a la isla…". Es normal.
+
+**De la 0.5.7:** buceo y ciudad hundida (Ctrl baja y Espacio sube, con 25 segundos de aire), criaturas de la Costa, el Desierto de vidrio con el Faro de Vidrio y la Reina Espejo, camioneta, lancha y avioneta, un índice que junta lo de todos los cofres y viajes entre faros encendidos.
 
 **De la 0.5.6:** tribus y alianzas (N, o Select y después R1), duelos (mantener G o la cruceta abajo mirando a otro jugador), una arena junto al Cruce viejo, la Costa hundida, buggy, velero y globo, agacharse (C, o apretar la palanca derecha) y ataques nuevos de los dragones.
 
@@ -37,12 +40,12 @@ Para comprobar que los archivos son los originales, estos son sus SHA-256. En Po
 | Archivo | SHA-256 |
 |---|---|
 | `Archipielago.exe` | `582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb` |
-| `Archipielago.pck` | `16080aa479ec92a7236ca55f8ecfe0d01e62ebf9da929cd11aacf0652353aaeb` |
-| `Archipielago-2.pck` | `33a7fff09605fceb23be0cbb2dfc5c5fbd6ed3ed1f145c99daccc7037981b71a` |
-| `Archipielago-3.pck` | `89ca21e83921bf6a4e3478a9c68e3bd813f5cf1fbb683d0f5a5c22584f511b3f` |
-| `Archipielago-4.pck` | `8d5eea562dd13ce2d2d39b714223d3f6e5b4d86d1bf9d1d267f4e641795e227a` |
-| `Archipielago-5.pck` | `bad0c50fecbd7abea32e758d1d55df32f6f5b5ff417f71cd928deca0080ed1a0` |
-| `Archipielago-6.pck` | `a6bd14718ddf280fc1c5c13dbc4e6497babd6e483faaac4a509ce10228009f4d` |
+| `Archipielago.pck` | `fcde9e0d325fb94b518d6a822d543b69702abb882e998e8e83624544fff2d4dc` |
+| `Archipielago-2.pck` | `f7f9b772e05d57b6ea48504ced23df04494d8e9eebb37b949bb3129030389cba` |
+| `Archipielago-3.pck` | `1b64db5d07cd6bd52d06268ba07c3098ad1ef5ed453b6a595b4678ff9aaaf2ae` |
+| `Archipielago-4.pck` | `40a83484a2d1e45596d8075a829baa7b0fa02060bfe7b15066bacaf97d7d535d` |
+| `Archipielago-5.pck` | `836711dccadb90b25d39d9d9357c48c0a2370072695d4f8cf8493f4583d158d1` |
+| `Archipielago-6.pck` | `a4f58c6b7b3cdd74a2230a78eca4649a07444c718e1a25786fff7bb145b64b5f` |
 
 El `.exe` es el oficial de Godot 4.8 para juegos exportados, sin cambios.
 
