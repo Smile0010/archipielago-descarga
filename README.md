@@ -1,10 +1,23 @@
-# Archipiélago: versión de prueba 0.5.16
+# Archipiélago: versión de prueba 0.5.17
 
 ### [Descargar para Windows](https://github.com/Smile0010/archipielago-descarga/archive/refs/heads/main.zip)
 
-Son unos 550 MB. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
+Son unos 557 MB. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
 
 Es una versión de prueba de un juego de supervivencia: una pradera, una costa hundida y un desierto de vidrio para recorrer, juntar materiales, fabricar, cocinar, domesticar criaturas y construir casas. Hay cofres, un kart y una balsa, máquinas para hacer caminos y pantalla dividida para dos. También tiene combate, un dungeon con su jefe, día y noche, criaturas nocturnas, tormentas, una guía de objetos y una pista para probar todos los vehículos, que se abre desde el menú.
+
+**Lo nuevo en la 0.5.17:**
+
+- **Se puede cavar la montaña.** Con el pico abrís túneles. Sin refuerzo aguantan 5 minutos, avisan 20 segundos antes y se derrumban.
+- **La tuneladora** es un vehículo nuevo que cava y va reforzando con concreto y arcos de acero: lo que refuerza no se cae.
+  - No se puede cavar cerca de casas, talleres, pueblos, ruinas, caminos, faros ni nidos de dragones.
+  - Lo que queda tirado en un túnel que se derrumba aparece arriba.
+- **Menú más corto.** "Jugar" pregunta si es solo, en pantalla dividida o para compartir, y en cuál de los cuatro mundos.
+- **Los mundos nuevos arrancan de cero,** sin vehículos ni casas armadas. La partida que ya tenían queda como Mundo 1, igual que estaba.
+- **El kart y la balsa** ahora se pueden fabricar.
+- **Voces nuevas:** quejidos y esfuerzos propios de cada personaje, gritos y risa de la Capitana y murmullo de los vecinos.
+- **"Preparando los gráficos"** avisa que hay que esperar solo la primera vez, o si cambia la versión, la calidad o la placa.
+- **El suelo de la Pradera** tiene bordes nítidos entre pasto, roca, nieve y caminos.
 
 **Lo nuevo en la 0.5.16:**
 
@@ -57,7 +70,7 @@ Es una versión de prueba de un juego de supervivencia: una pradera, una costa h
 - **La niebla del Pantano** se funde mejor con los árboles y ya no hace cortes ni puntitos.
 - **La barra de vida de los dragones** queda siempre arriba de la cabeza.
 
-Para jugar juntos, todos y el servidor tienen que tener la 0.5.16. Si tenés la 0.5.15.1 se bajan unos 390 MB, aunque el menú diga 568. Las partidas se abren igual.
+Para jugar juntos, todos y el servidor tienen que tener la 0.5.17. Las partidas se abren igual.
 
 **De la 0.5.13:**
 
@@ -101,7 +114,7 @@ Si tenés la 0.5.12.1 se bajan unos 250 MB, aunque el menú diga más. Las parti
 - La primera vez que se entra a cada faro el juego se puede trabar unos 2 o 3 segundos.
 - Estas versiones no se probaron en Windows antes de publicarlas. Si algo falla, contanos qué estabas haciendo.
 
-**Para actualizar:** si tenés la 0.5.4 o una posterior, abrí el juego y tocá **Actualizar a la versión 0.5.16**, arriba a la derecha del menú. Baja hasta 568 MB. Las versiones anteriores a la 0.5.4 no traen ese botón: bajá el zip. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
+**Para actualizar:** esta vez hay que instalar de nuevo, una sola vez, porque la 0.5.17 trae un archivo nuevo para los túneles. Bajá el zip de arriba y extraelo en una carpeta nueva. Las partidas y los ajustes se conservan. Desde la próxima vuelve a alcanzar con el botón **Actualizar** del menú. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
 
 **La primera vez que entrás a la isla** puede tardar varios segundos con el cartel "Entrando a la isla…". Es normal.
 
@@ -132,24 +145,25 @@ Para comprobar que los archivos son los originales, estos son sus SHA-256. En Po
 | Archivo | SHA-256 |
 |---|---|
 | `Archipielago.exe` | `582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb` |
-| `Archipielago.pck` | `c9ba4b6a0e41aa9e47b24f3b18a7258384d9b82688d6c4087077c1e740a44a0e` |
-| `Archipielago-2.pck` | `b6f347e3d2ff46a77d0907daebdc9484f37ac4045aba97f2f5ce1b13146fd28f` |
+| `libvoxel.windows.template_release.x86_64.dll` | `cff4fdefa8d3348860bc241ed9eb86f96d31c2e6e7da8a304c890ec018115bf0` |
+| `Archipielago.pck` | `cfad70e07d2071ba0d6cccc0cbcebb3fc0c394ce0e1586b999697bf66b114536` |
+| `Archipielago-2.pck` | `bd09d69baeb0e35edda61c4cf03de02c555e9b7e23a4b8a8a3912a6565c00551` |
 | `Archipielago-3.pck` | `3e34e5a63445e14c42efe0032017d0c9e92e0a8b20804230e24ce9ff168ba87f` |
-| `Archipielago-4.pck` | `63904b15189047c4179581282ba3513f11e9c4d0aa6bce7f5cb2d0aef7f3b0c3` |
+| `Archipielago-4.pck` | `c363d3a712d27650b533c65953e7cf12428a93c8d3754b7e8e50443adcfa944b` |
 | `Archipielago-5.pck` | `29fadb3ad21519779473f7f68ee042e747565192b9999117dc3aa3f8192f28ba` |
 | `Archipielago-6.pck` | `a8ea4b8cde003c74eac27a6bed27328fabb47ab045202eea53803bcf706b0959` |
 | `Archipielago-7.pck` | `f7e93fc82196a186bdffe873525d29dc718147d007d99255c7c53cec543614b4` |
 | `Archipielago-8.pck` | `c89d9caefe8c305e8e6433ebc3eb8a670e835c9914e5e9c1ff3f3d4ac2c63ad3` |
-| `Archipielago-9.pck` | `b2c3dd20894159e06155f2124393f721470a8746021e386a95cd33e0f23e90e8` |
+| `Archipielago-9.pck` | `932d6c2cfd722094b73ae0ee013dca7b3503f771c6273548dffdb34eb1dbe5e4` |
 
-El `.exe` es el oficial de Godot 4.8 para juegos exportados, sin cambios.
+El `.exe` es el oficial de Godot 4.8 para juegos exportados, sin cambios. El `.dll` es la biblioteca [Voxel Tools](https://github.com/Zylann/godot_voxel), que hace los túneles; su licencia está en `LICENCIA-Voxel.txt`.
 
 ## Cómo abrirlo
 
 Si ya tenías una versión anterior, extraé esta en una carpeta nueva y borrá la otra. Para jugar en un servidor, todos tienen que usar la misma versión.
 
 1. Bajá el zip y elegí **Extraer todo**. No lo abras desde adentro del zip.
-2. Entrá en la carpeta `Archipielago` y abrí `Archipielago.exe`. Dejá los siete archivos grandes juntos: el juego los necesita. Como no está firmado, SmartScreen puede avisar que no conoce al autor. Eso es distinto de una alerta de virus: si confiás en quien te lo pasó, elegí **Más información** y **Ejecutar de todas formas**.
+2. Entrá en la carpeta `Archipielago` y abrí `Archipielago.exe`. Dejá todos los archivos juntos: el juego los necesita. Como no está firmado, SmartScreen puede avisar que no conoce al autor. Eso es distinto de una alerta de virus: si confiás en quien te lo pasó, elegí **Más información** y **Ejecutar de todas formas**.
 3. Para jugar solo o de a dos en la misma PC no hace falta nada más. Para entrar a un servidor, escribí la dirección que te pasen.
 
 PC recomendada: Windows 10 u 11 de 64 bits, 8 GB de RAM y una placa como la RX 580 o mejor.

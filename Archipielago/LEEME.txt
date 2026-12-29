@@ -1,4 +1,4 @@
-ARCHIPIÉLAGO, VERSIÓN 0.5.16
+ARCHIPIÉLAGO, VERSIÓN 0.5.17
 
 Descomprimí toda la carpeta y abrí Archipielago.exe. Si Windows avisa que no
 conoce al autor, elegí "Más información" y "Ejecutar de todas formas".
@@ -6,7 +6,11 @@ conoce al autor, elegí "Más información" y "Ejecutar de todas formas".
 Cuando hay una versión nueva, el menú muestra "Actualizar a la versión...". Las
 partidas y los ajustes quedan como están.
 
-Para jugar con amigos en tu partida: "Compartir mi partida con amigos" en el menú, o
+"Jugar" pregunta si es solo, en pantalla dividida o para compartir, y en cuál de
+los cuatro mundos. El Mundo 1 es la partida que ya tenías. Los nuevos arrancan de
+cero: sin vehículos ni casas armadas.
+
+Para jugar con amigos en tu partida: "Jugar" y "Compartir con amigos por la red", o
 Esc y "Compartir partida". Ellos entran con "Entrar a la partida de un amigo".
 
 Teclado: WASD mover, mouse mirar, Mayús correr, Espacio saltar, Ctrl deslizarte, C agacharte,
@@ -42,7 +46,7 @@ hormigonera, y usalas en ese orden. Avanzá manteniendo el clic izquierdo (R1 en
 el joystick). La hormigonera gasta bolsas de concreto, que salen de piedra y
 arcilla. El kart anda despacio por el pasto y rápido por esos caminos.
 
-"Pista de prueba de vehículos", en el menú, tiene uno de cada vehículo y una
+"Pista de prueba de vehículos", en Ajustes, Pruebas, tiene uno de cada vehículo y una
 franja de cada suelo para comparar. No toca tu partida.
 
 Para construir casas: apretá B, elegí Habitación y marcá dos esquinas. Gasta
@@ -52,5 +56,5 @@ materiales de la mochila. Para probar sin juntar nada, prendé en Ajustes
 Dos jugadores: con un joystick, uno juega con teclado y el otro con el joystick.
 Con dos joysticks, uno cada uno.
 
-"Prueba de rendimiento" recorre la Pradera en las tres calidades y te deja copiar
+"Prueba de rendimiento", en el mismo lugar, recorre la Pradera en las tres calidades y te deja copiar
 el resultado.
