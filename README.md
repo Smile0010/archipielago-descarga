@@ -1,4 +1,4 @@
-# Archipiélago: versión de prueba 0.5.17.1
+# Archipiélago: versión de prueba 0.5.17.2
 
 ### [Descargar para Windows](https://github.com/Smile0010/archipielago-descarga/archive/refs/heads/main.zip)
 
@@ -6,7 +6,9 @@ Son unos 557 MB. Es un solo zip, con el juego en la carpeta `Archipielago`. GitH
 
 Es una versión de prueba de un juego de supervivencia: una pradera, una costa hundida y un desierto de vidrio para recorrer, juntar materiales, fabricar, cocinar, domesticar criaturas y construir casas. Hay cofres, un kart y una balsa, máquinas para hacer caminos y pantalla dividida para dos. También tiene combate, un dungeon con su jefe, día y noche, criaturas nocturnas, tormentas, una guía de objetos y una pista para probar todos los vehículos, que se abre desde el menú.
 
-**La 0.5.17.1** trae dos arreglos en los túneles y un ajuste en los mundos guardados. Al bajarte de un vehículo adentro de un túnel quedás en el túnel, y la cámara ya no se sale al ir marcha atrás. Si tenés la 0.5.17 se bajan unos 13 MB, aunque el menú diga 571, y se puede jugar con alguien que la tenga.
+**La 0.5.17.2** arregla que, en un mundo nuevo sin ningún vehículo, quedabas quieto para siempre si algo te volteaba, o al nadar, trepar o colgarte. Si tenés la 0.5.17 o la 0.5.17.1 se bajan unos 13 MB, aunque el menú diga 571, y se puede jugar con alguien que las tenga.
+
+**La 0.5.17.1** trae dos arreglos en los túneles y un ajuste en los mundos guardados. Al bajarte de un vehículo adentro de un túnel quedás en el túnel, y la cámara ya no se sale al ir marcha atrás.
 
 **Lo nuevo en la 0.5.17:**
 
@@ -116,7 +118,7 @@ Si tenés la 0.5.12.1 se bajan unos 250 MB, aunque el menú diga más. Las parti
 - La primera vez que se entra a cada faro el juego se puede trabar unos 2 o 3 segundos.
 - Estas versiones no se probaron en Windows antes de publicarlas. Si algo falla, contanos qué estabas haciendo.
 
-**Para actualizar:** si tenés la 0.5.17, abrí el juego y tocá **Actualizar a la versión 0.5.17.1**, arriba a la derecha del menú. Si tenés una anterior hay que instalar de nuevo, una sola vez, porque desde la 0.5.17 hay un archivo nuevo para los túneles: bajá el zip de arriba y extraelo en una carpeta nueva. Los ajustes se conservan. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
+**Para actualizar:** si tenés la 0.5.17 o la 0.5.17.1, abrí el juego y tocá **Actualizar a la versión 0.5.17.2**, arriba a la derecha del menú. Si tenés una anterior hay que instalar de nuevo, una sola vez, porque desde la 0.5.17 hay un archivo nuevo para los túneles: bajá el zip de arriba y extraelo en una carpeta nueva. Los ajustes se conservan. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
 
 **La primera vez que entrás a la isla** puede tardar varios segundos con el cartel "Entrando a la isla…". Es normal.
 
@@ -148,7 +150,7 @@ Para comprobar que los archivos son los originales, estos son sus SHA-256. En Po
 |---|---|
 | `Archipielago.exe` | `582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb` |
 | `libvoxel.windows.template_release.x86_64.dll` | `cff4fdefa8d3348860bc241ed9eb86f96d31c2e6e7da8a304c890ec018115bf0` |
-| `Archipielago.pck` | `4e02bba77690dc2cc6fb788597d05e2f894bde46a84f7919fcc65d24c9a46a97` |
+| `Archipielago.pck` | `0ea07cad99e26fa7c02c809e7cd55e60e448046893a06c9bcfb72c37b450b874` |
 | `Archipielago-2.pck` | `bd09d69baeb0e35edda61c4cf03de02c555e9b7e23a4b8a8a3912a6565c00551` |
 | `Archipielago-3.pck` | `3e34e5a63445e14c42efe0032017d0c9e92e0a8b20804230e24ce9ff168ba87f` |
 | `Archipielago-4.pck` | `c363d3a712d27650b533c65953e7cf12428a93c8d3754b7e8e50443adcfa944b` |
