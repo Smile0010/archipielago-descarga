@@ -1,10 +1,12 @@
-# Archipiélago: versión de prueba 0.5.12
+# Archipiélago: versión de prueba 0.5.12.1
 
 ### [Descargar para Windows](https://github.com/Smile0010/archipielago-descarga/archive/refs/heads/main.zip)
 
 Son unos 475 MB. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
 
 Es una versión de prueba de un juego de supervivencia: una pradera, una costa hundida y un desierto de vidrio para recorrer, juntar materiales, fabricar, cocinar, domesticar criaturas y construir casas. Hay cofres, un kart y una balsa, máquinas para hacer caminos y pantalla dividida para dos. También tiene combate, un dungeon con su jefe, día y noche, criaturas nocturnas, tormentas, una guía de objetos y una pista para probar todos los vehículos, que se abre desde el menú.
+
+**Lo nuevo en la 0.5.12.1:** los personajes caminan con la espalda derecha y corren apenas inclinados. Si tenés la 0.5.12 se bajan unos 12 MB, aunque el menú diga 485. Se puede jugar con alguien que todavía tenga la 0.5.12.
 
 **Lo nuevo en la 0.5.12:**
 
@@ -40,7 +42,7 @@ Es una versión de prueba de un juego de supervivencia: una pradera, una costa h
 - Para jugar juntos, todos y el servidor tienen que tener la 0.5.12.
 - Esta versión no se probó en Windows antes de publicarla. Si algo falla, contanos qué estabas haciendo.
 
-**Para actualizar:** si tenés la 0.5.4 o una posterior, abrí el juego y tocá **Actualizar a la versión 0.5.12**, arriba a la derecha del menú. Baja hasta 485 MB. Las versiones anteriores a la 0.5.4 no traen ese botón: bajá el zip. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
+**Para actualizar:** si tenés la 0.5.4 o una posterior, abrí el juego y tocá **Actualizar a la versión 0.5.12.1**, arriba a la derecha del menú. Baja hasta 485 MB. Las versiones anteriores a la 0.5.4 no traen ese botón: bajá el zip. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
 
 **La primera vez que entrás a la isla** puede tardar varios segundos con el cartel "Entrando a la isla…". Es normal.
 
@@ -71,7 +73,7 @@ Para comprobar que los archivos son los originales, estos son sus SHA-256. En Po
 | Archivo | SHA-256 |
 |---|---|
 | `Archipielago.exe` | `582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb` |
-| `Archipielago.pck` | `96e05a0b08c963f023ee80750c64c7434119aabbb949b34f9d0d2a1c940c1781` |
+| `Archipielago.pck` | `a003f6f642309b49e7f27ab2fed5b62ac576034cf04d8b086fb356bc92537cf9` |
 | `Archipielago-2.pck` | `4de2ab549c8c23f16be29a9089ae4304a337a2f669c694bea64d3fb78abd04dc` |
 | `Archipielago-3.pck` | `d4bbd1e94dc342a3841da9e271ed3efa10746a89f1c860619026fd5d0d40cca6` |
 | `Archipielago-4.pck` | `63904b15189047c4179581282ba3513f11e9c4d0aa6bce7f5cb2d0aef7f3b0c3` |
