@@ -1,19 +1,19 @@
 {
   "formato": 1,
-  "version": "0.5.16",
-  "commit": "d229b3c3f69b84e8bda725bb158e0af211448bb5",
-  "huella": "078b90130a648d0e65bbb2ed0ca536c9e0d2155d00a72b772b731cfef9a426e3",
-  "novedades": "Grutas, templos y torres para explorar, con cofres y tres talismanes nuevos. Personaje nuevo, la Morocha. Los que te persiguen ya no se clavan contra los árboles, y el juego se cierra menos seguido por el sonido. Para jugar juntos, todos y el servidor tienen que pasar a esta versión. Desde la 0.5.15.1 se bajan unos 390 MB.",
+  "version": "0.5.17",
+  "commit": "859b332cbfdc4e6cf3af15099dc1f07e894abfc1",
+  "huella": "bb941c5b0f0192372f559fb1af17d77695cfc99a509538463c204f170b9bad58",
+  "novedades": "Túneles en la montaña y una tuneladora que los refuerza, menú más corto con cuatro mundos y voces nuevas. Esta vez hay que instalar de nuevo, una sola vez: bajá el zip de la página y extraelo en una carpeta nueva. Las partidas se conservan. Todos y el servidor tienen que pasar a esta versión.",
   "archivos": [
     {
       "nombre": "Archipielago.pck",
-      "bytes": 12784816,
-      "sha256": "c9ba4b6a0e41aa9e47b24f3b18a7258384d9b82688d6c4087077c1e740a44a0e"
+      "bytes": 12944244,
+      "sha256": "cfad70e07d2071ba0d6cccc0cbcebb3fc0c394ce0e1586b999697bf66b114536"
     },
     {
       "nombre": "Archipielago-2.pck",
-      "bytes": 83497636,
-      "sha256": "b6f347e3d2ff46a77d0907daebdc9484f37ac4045aba97f2f5ce1b13146fd28f"
+      "bytes": 84067664,
+      "sha256": "bd09d69baeb0e35edda61c4cf03de02c555e9b7e23a4b8a8a3912a6565c00551"
     },
     {
       "nombre": "Archipielago-3.pck",
@@ -22,8 +22,8 @@
     },
     {
       "nombre": "Archipielago-4.pck",
-      "bytes": 39363360,
-      "sha256": "63904b15189047c4179581282ba3513f11e9c4d0aa6bce7f5cb2d0aef7f3b0c3"
+      "bytes": 40217924,
+      "sha256": "c363d3a712d27650b533c65953e7cf12428a93c8d3754b7e8e50443adcfa944b"
     },
     {
       "nombre": "Archipielago-5.pck",
@@ -47,13 +47,13 @@
     },
     {
       "nombre": "Archipielago-9.pck",
-      "bytes": 75361412,
-      "sha256": "b2c3dd20894159e06155f2124393f721470a8746021e386a95cd33e0f23e90e8"
+      "bytes": 76598688,
+      "sha256": "932d6c2cfd722094b73ae0ee013dca7b3503f771c6273548dffdb34eb1dbe5e4"
     }
   ],
   "servidor": {
-    "bytes": 82370884,
-    "sha256": "ab2541324d02f9f8e1daff2d94702b60dd6ba082b0743dfb48b6e0f1a6fb277f",
-    "motor": "4.8.0.stable"
+    "bytes": 82498540,
+    "sha256": "d0663c909716e4ce0889a7db62c3c767a6a6916b0fec932287295b0d94e6f69a",
+    "motor": "4.8.0.stable+voxel-1.7"
   }
 }
