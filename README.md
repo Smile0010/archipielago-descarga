@@ -1,14 +1,21 @@
-# Archipiélago: versión de prueba 0.5.12.1
+# Archipiélago: versión de prueba 0.5.13
 
 ### [Descargar para Windows](https://github.com/Smile0010/archipielago-descarga/archive/refs/heads/main.zip)
 
-Son unos 475 MB. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
+Son unos 479 MB. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
 
 Es una versión de prueba de un juego de supervivencia: una pradera, una costa hundida y un desierto de vidrio para recorrer, juntar materiales, fabricar, cocinar, domesticar criaturas y construir casas. Hay cofres, un kart y una balsa, máquinas para hacer caminos y pantalla dividida para dos. También tiene combate, un dungeon con su jefe, día y noche, criaturas nocturnas, tormentas, una guía de objetos y una pista para probar todos los vehículos, que se abre desde el menú.
 
-**Lo nuevo en la 0.5.12.1:** los personajes caminan con la espalda derecha y corren apenas inclinados. Si tenés la 0.5.12 se bajan unos 12 MB, aunque el menú diga 485. Se puede jugar con alguien que todavía tenga la 0.5.12.
+**Lo nuevo en la 0.5.13:**
 
-**Lo nuevo en la 0.5.12:**
+- **El Lobizón ya no atraviesa las paredes.** Las rodea y busca por dónde entrar. Con la puerta cerrada no te lastima, y si la dejás abierta, entra.
+- **Niebla en el Pantano de la Pradera.** Es baja y te tapa hasta la cintura. Es más cerrada de noche y al amanecer, afloja al mediodía, y el viento fuerte se la lleva. No entra a las casas.
+- **Personajes para elegir:** el jardinero, el de la camisa azul y el de la camisa a rayas están rehechos, con la estatura de siempre. Con el del sombrero, la ninja y la exploradora, ya son los seis nuevos.
+- **Piratas:** cada uno muestra su propia cara en la barra de vida. Antes compartían una.
+
+Si tenés la 0.5.12.1 se bajan unos 250 MB, aunque el menú diga más. Se puede jugar con alguien que todavía tenga la 0.5.12, y las partidas se abren igual.
+
+**De la 0.5.12:**
 
 - **Olas gigantes y surf.** En la bahía que está 400 metros al oeste del campamento rompe una cada 44 segundos. La tabla se arma en la orilla con 14 de madera y 10 de fibra.
 - **El Faro Alto y El Último Farero.** Una torre nueva en una isla chica al lado del Pico, en las Cumbres flotantes, con un jefe nuevo arriba de todo. Para subir hay que reparar la lente.
@@ -39,10 +46,10 @@ Es una versión de prueba de un juego de supervivencia: una pradera, una costa h
 
 - La primera entrada prepara los gráficos: en una PC con video integrado tarda unos dos minutos, igual que antes.
 - La primera vez que se entra a cada faro el juego se puede trabar unos 2 o 3 segundos.
-- Para jugar juntos, todos y el servidor tienen que tener la 0.5.12.
-- Esta versión no se probó en Windows antes de publicarla. Si algo falla, contanos qué estabas haciendo.
+- Para jugar juntos, todos y el servidor tienen que tener la 0.5.12 o una posterior.
+- Estas versiones no se probaron en Windows antes de publicarlas. Si algo falla, contanos qué estabas haciendo.
 
-**Para actualizar:** si tenés la 0.5.4 o una posterior, abrí el juego y tocá **Actualizar a la versión 0.5.12.1**, arriba a la derecha del menú. Baja hasta 485 MB. Las versiones anteriores a la 0.5.4 no traen ese botón: bajá el zip. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
+**Para actualizar:** si tenés la 0.5.4 o una posterior, abrí el juego y tocá **Actualizar a la versión 0.5.13**, arriba a la derecha del menú. Baja hasta 485 MB. Las versiones anteriores a la 0.5.4 no traen ese botón: bajá el zip. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
 
 **La primera vez que entrás a la isla** puede tardar varios segundos con el cartel "Entrando a la isla…". Es normal.
 
@@ -73,12 +80,12 @@ Para comprobar que los archivos son los originales, estos son sus SHA-256. En Po
 | Archivo | SHA-256 |
 |---|---|
 | `Archipielago.exe` | `582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb` |
-| `Archipielago.pck` | `a003f6f642309b49e7f27ab2fed5b62ac576034cf04d8b086fb356bc92537cf9` |
-| `Archipielago-2.pck` | `4de2ab549c8c23f16be29a9089ae4304a337a2f669c694bea64d3fb78abd04dc` |
-| `Archipielago-3.pck` | `d4bbd1e94dc342a3841da9e271ed3efa10746a89f1c860619026fd5d0d40cca6` |
+| `Archipielago.pck` | `79d78b7245681df00b7ec6b4bd552c3b37a7b0734b24eb3ad31aab10e4857d31` |
+| `Archipielago-2.pck` | `bdd653427b5cea6b19f9557892aa71fe2a2a1a0f7b63d7bd1701b87ba507c567` |
+| `Archipielago-3.pck` | `3e34e5a63445e14c42efe0032017d0c9e92e0a8b20804230e24ce9ff168ba87f` |
 | `Archipielago-4.pck` | `63904b15189047c4179581282ba3513f11e9c4d0aa6bce7f5cb2d0aef7f3b0c3` |
 | `Archipielago-5.pck` | `29fadb3ad21519779473f7f68ee042e747565192b9999117dc3aa3f8192f28ba` |
-| `Archipielago-6.pck` | `1027acf4fc7d386066275520a85f7a9f63090f1b15c166b83b5ec14929567862` |
+| `Archipielago-6.pck` | `21533056dc4e13c06717778926d3c521ccb1eaca04457030f48f0d73f485f1e9` |
 | `Archipielago-7.pck` | `000cfeb8913e46c4c97dce1623592e819d3dd701a81ec56ba4c1fc283ab779b8` |
 | `Archipielago-8.pck` | `f61b091686f1e2684b749a3783222da870dde72c644590eba7c021a453c8b395` |
 
