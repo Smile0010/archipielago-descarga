@@ -1,14 +1,14 @@
 {
   "formato": 1,
-  "version": "0.5.17",
-  "commit": "859b332cbfdc4e6cf3af15099dc1f07e894abfc1",
+  "version": "0.5.17.1",
+  "commit": "5f1729b4b68992bc96a8ac18007df97283a55ba0",
   "huella": "bb941c5b0f0192372f559fb1af17d77695cfc99a509538463c204f170b9bad58",
-  "novedades": "Túneles en la montaña y una tuneladora que los refuerza, menú más corto con cuatro mundos y voces nuevas. Esta vez hay que instalar de nuevo, una sola vez: bajá el zip de la página y extraelo en una carpeta nueva. Todos y el servidor tienen que pasar a esta versión.",
+  "novedades": "Dos arreglos en los túneles: al bajarte de un vehículo adentro quedás en el túnel, y la cámara ya no se sale al ir marcha atrás. También un ajuste en los mundos guardados. Se puede jugar con alguien que tenga la 0.5.17. Desde esa versión se bajan unos 13 MB.",
   "archivos": [
     {
       "nombre": "Archipielago.pck",
-      "bytes": 12944244,
-      "sha256": "cfad70e07d2071ba0d6cccc0cbcebb3fc0c394ce0e1586b999697bf66b114536"
+      "bytes": 12949108,
+      "sha256": "4e02bba77690dc2cc6fb788597d05e2f894bde46a84f7919fcc65d24c9a46a97"
     },
     {
       "nombre": "Archipielago-2.pck",
@@ -52,8 +52,8 @@
     }
   ],
   "servidor": {
-    "bytes": 82498540,
-    "sha256": "d0663c909716e4ce0889a7db62c3c767a6a6916b0fec932287295b0d94e6f69a",
+    "bytes": 82503388,
+    "sha256": "75322b5d3844a457cf111ea43faf7e988259e0731d19845dccc2bb637fb3352d",
     "motor": "4.8.0.stable+voxel-1.7"
   }
 }
