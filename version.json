@@ -1,19 +1,19 @@
 {
   "formato": 1,
-  "version": "0.5.15.1",
-  "commit": "310b40ff7b6ee9e3cbe1259b79c23a2a05326f4f",
+  "version": "0.5.16",
+  "commit": "d229b3c3f69b84e8bda725bb158e0af211448bb5",
   "huella": "078b90130a648d0e65bbb2ed0ca536c9e0d2155d00a72b772b731cfef9a426e3",
-  "novedades": "Caminata y carrera nuevas, con movimientos de personas reales. Las manos agarran de verdad las armas, las herramientas y los volantes. El salto desde parado va derecho y el juego se cierra menos seguido por el sonido. Se puede jugar con alguien que tenga la 0.5.15. Desde esa versión se bajan unos 180 MB.",
+  "novedades": "Grutas, templos y torres para explorar, con cofres y tres talismanes nuevos. Personaje nuevo, la Morocha. Los que te persiguen ya no se clavan contra los árboles, y el juego se cierra menos seguido por el sonido. Para jugar juntos, todos y el servidor tienen que pasar a esta versión. Desde la 0.5.15.1 se bajan unos 390 MB.",
   "archivos": [
     {
       "nombre": "Archipielago.pck",
-      "bytes": 12685012,
-      "sha256": "e2babc3baa7cca261fb587f1148aad7d756c1eac29ca7c52eca8de397ae6bf18"
+      "bytes": 12784816,
+      "sha256": "c9ba4b6a0e41aa9e47b24f3b18a7258384d9b82688d6c4087077c1e740a44a0e"
     },
     {
       "nombre": "Archipielago-2.pck",
-      "bytes": 81367516,
-      "sha256": "b543e42eb563187f555e98c8f16dff3af5af637d4b0229975f1d6fa347fa49da"
+      "bytes": 83497636,
+      "sha256": "b6f347e3d2ff46a77d0907daebdc9484f37ac4045aba97f2f5ce1b13146fd28f"
     },
     {
       "nombre": "Archipielago-3.pck",
@@ -32,28 +32,28 @@
     },
     {
       "nombre": "Archipielago-6.pck",
-      "bytes": 87298716,
-      "sha256": "b981a234e9931f104ea99b2708edd244710667abace707bb8d7bdbdf221111f9"
+      "bytes": 88726864,
+      "sha256": "a8ea4b8cde003c74eac27a6bed27328fabb47ab045202eea53803bcf706b0959"
     },
     {
       "nombre": "Archipielago-7.pck",
-      "bytes": 72364444,
-      "sha256": "e23ae9aba364f58c43385f2ec3496d395f20e3a2127747082b322e1dacea6826"
+      "bytes": 62927260,
+      "sha256": "f7e93fc82196a186bdffe873525d29dc718147d007d99255c7c53cec543614b4"
     },
     {
       "nombre": "Archipielago-8.pck",
-      "bytes": 76260392,
-      "sha256": "237aafb54142a0769ec94ae3549279bfe920ae7e6a189791c38e91134d97c34c"
+      "bytes": 67871784,
+      "sha256": "c89d9caefe8c305e8e6433ebc3eb8a670e835c9914e5e9c1ff3f3d4ac2c63ad3"
     },
     {
       "nombre": "Archipielago-9.pck",
-      "bytes": 77448796,
-      "sha256": "39c990cfc003a687fbbc8615e45aa573c48cc756c8df11ee4c68bd25a850b3e1"
+      "bytes": 75361412,
+      "sha256": "b2c3dd20894159e06155f2124393f721470a8746021e386a95cd33e0f23e90e8"
     }
   ],
   "servidor": {
-    "bytes": 82274976,
-    "sha256": "49eeb9af0d4b8d6a2e2d94e41c0dbde78774635a3b6d9b22e7780c69f3cdfb72",
+    "bytes": 82370884,
+    "sha256": "ab2541324d02f9f8e1daff2d94702b60dd6ba082b0743dfb48b6e0f1a6fb277f",
     "motor": "4.8.0.stable"
   }
 }
