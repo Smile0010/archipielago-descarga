@@ -1,14 +1,14 @@
 {
   "formato": 1,
-  "version": "0.5.12",
-  "commit": "d8907b8f6142d5475b763fdbe721f9465da7f48c",
+  "version": "0.5.12.1",
+  "commit": "f38f0c5261b0e01d4f3a6bd3ce4f5275b4f82bf2",
   "huella": "078b90130a648d0e65bbb2ed0ca536c9e0d2155d00a72b772b731cfef9a426e3",
-  "novedades": "Olas gigantes y surf, el Faro Alto con un jefe nuevo, titanio, perros y gatos, halcones, mutaciones y el Terror Negro, vehículos con choque de verdad y personajes, jefes, piratas y criaturas con aspecto nuevo. Corrige que el juego se cerrara solo al cargar y que la primera entrada te dejara afuera de tu partida. Para jugar juntos, todos y el servidor tienen que pasar a esta versión.",
+  "novedades": "Los personajes caminan con la espalda derecha y corren apenas inclinados. Si tenés la 0.5.12 se bajan unos 12 MB. Se puede jugar con alguien que todavía tenga la 0.5.12.",
   "archivos": [
     {
       "nombre": "Archipielago.pck",
-      "bytes": 11766048,
-      "sha256": "96e05a0b08c963f023ee80750c64c7434119aabbb949b34f9d0d2a1c940c1781"
+      "bytes": 11766784,
+      "sha256": "a003f6f642309b49e7f27ab2fed5b62ac576034cf04d8b086fb356bc92537cf9"
     },
     {
       "nombre": "Archipielago-2.pck",
@@ -47,8 +47,8 @@
     }
   ],
   "servidor": {
-    "bytes": 82134676,
-    "sha256": "5e8fdcec05890930e3b905a0b726e823098d3b41ea26f3c081d594d34dae7d42",
+    "bytes": 82135396,
+    "sha256": "b8b9ce40ba86bc81f9b454aa59cdfc6e2bdb9d6b91fc7fa0e5b7202cd68d31d3",
     "motor": "4.8.0.stable"
   }
 }
