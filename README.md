@@ -1,12 +1,25 @@
-# Archipiélago: versión de prueba 0.5.15.1
+# Archipiélago: versión de prueba 0.5.16
 
 ### [Descargar para Windows](https://github.com/Smile0010/archipielago-descarga/archive/refs/heads/main.zip)
 
-Son unos 560 MB. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
+Son unos 550 MB. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
 
 Es una versión de prueba de un juego de supervivencia: una pradera, una costa hundida y un desierto de vidrio para recorrer, juntar materiales, fabricar, cocinar, domesticar criaturas y construir casas. Hay cofres, un kart y una balsa, máquinas para hacer caminos y pantalla dividida para dos. También tiene combate, un dungeon con su jefe, día y noche, criaturas nocturnas, tormentas, una guía de objetos y una pista para probar todos los vehículos, que se abre desde el menú.
 
-**Lo nuevo en la 0.5.15.1:** caminata nueva y tres arreglos. Si tenés la 0.5.15 se bajan unos 180 MB, aunque el menú diga 584. Se puede jugar con alguien que tenga la 0.5.15.
+**Lo nuevo en la 0.5.16:**
+
+- **Grutas, templos y torres para explorar.** Hay una de cada una por isla, y en cada mundo están en otro lugar.
+  - En la **gruta** hay que ir despacio: el techo escucha y suelta estalactitas.
+  - En el **templo** hay baldosas falsas sobre un foso. Mientras alguien pisa la losa del balcón, los demás ven el camino bueno.
+  - En la **torre** la puerta se abre desde arriba, y algunos bloques se caen al rato de pisarlos.
+  - Cada una tiene su cofre, y cada jugador lo abre una sola vez. Ahí salen tres talismanes nuevos.
+- **Si guardan con cosas tiradas adentro,** al volver las encuentran en la puerta.
+- **El Lobizón** y los demás que te persiguen ya no se quedan clavados contra un árbol: lo rodean.
+- **Los gatos** tienen la cola entera: les faltaba un pedazo de un lado.
+- **Personaje nuevo: la Morocha,** el séptimo para elegir en el menú. Mide 1,48 m y es la más baja de todos.
+- **La descarga** pesa menos: las texturas de los vehículos y de los dragones ocupan 24 MB menos, sin cambios a la vista.
+
+**Lo nuevo en la 0.5.15.1:** caminata nueva y tres arreglos.
 
 - Los seis personajes caminan, trotan y corren con movimientos capturados de personas reales, sin las piernas abiertas.
 - Las manos agarran de verdad las armas, las herramientas, los volantes y la barra del dragón: los dedos cierran sobre el mango en los seis personajes.
@@ -44,7 +57,7 @@ Es una versión de prueba de un juego de supervivencia: una pradera, una costa h
 - **La niebla del Pantano** se funde mejor con los árboles y ya no hace cortes ni puntitos.
 - **La barra de vida de los dragones** queda siempre arriba de la cabeza.
 
-Para jugar juntos, todos y el servidor tienen que tener la 0.5.15. Si tenés la 0.5.13 se bajan unos 390 MB, aunque el menú diga 584. Las partidas se abren igual.
+Para jugar juntos, todos y el servidor tienen que tener la 0.5.16. Si tenés la 0.5.15.1 se bajan unos 390 MB, aunque el menú diga 568. Las partidas se abren igual.
 
 **De la 0.5.13:**
 
@@ -88,7 +101,7 @@ Si tenés la 0.5.12.1 se bajan unos 250 MB, aunque el menú diga más. Las parti
 - La primera vez que se entra a cada faro el juego se puede trabar unos 2 o 3 segundos.
 - Estas versiones no se probaron en Windows antes de publicarlas. Si algo falla, contanos qué estabas haciendo.
 
-**Para actualizar:** si tenés la 0.5.4 o una posterior, abrí el juego y tocá **Actualizar a la versión 0.5.15.1**, arriba a la derecha del menú. Baja hasta 584 MB. Las versiones anteriores a la 0.5.4 no traen ese botón: bajá el zip. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
+**Para actualizar:** si tenés la 0.5.4 o una posterior, abrí el juego y tocá **Actualizar a la versión 0.5.16**, arriba a la derecha del menú. Baja hasta 568 MB. Las versiones anteriores a la 0.5.4 no traen ese botón: bajá el zip. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
 
 **La primera vez que entrás a la isla** puede tardar varios segundos con el cartel "Entrando a la isla…". Es normal.
 
@@ -119,15 +132,15 @@ Para comprobar que los archivos son los originales, estos son sus SHA-256. En Po
 | Archivo | SHA-256 |
 |---|---|
 | `Archipielago.exe` | `582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb` |
-| `Archipielago.pck` | `e2babc3baa7cca261fb587f1148aad7d756c1eac29ca7c52eca8de397ae6bf18` |
-| `Archipielago-2.pck` | `b543e42eb563187f555e98c8f16dff3af5af637d4b0229975f1d6fa347fa49da` |
+| `Archipielago.pck` | `c9ba4b6a0e41aa9e47b24f3b18a7258384d9b82688d6c4087077c1e740a44a0e` |
+| `Archipielago-2.pck` | `b6f347e3d2ff46a77d0907daebdc9484f37ac4045aba97f2f5ce1b13146fd28f` |
 | `Archipielago-3.pck` | `3e34e5a63445e14c42efe0032017d0c9e92e0a8b20804230e24ce9ff168ba87f` |
 | `Archipielago-4.pck` | `63904b15189047c4179581282ba3513f11e9c4d0aa6bce7f5cb2d0aef7f3b0c3` |
 | `Archipielago-5.pck` | `29fadb3ad21519779473f7f68ee042e747565192b9999117dc3aa3f8192f28ba` |
-| `Archipielago-6.pck` | `b981a234e9931f104ea99b2708edd244710667abace707bb8d7bdbdf221111f9` |
-| `Archipielago-7.pck` | `e23ae9aba364f58c43385f2ec3496d395f20e3a2127747082b322e1dacea6826` |
-| `Archipielago-8.pck` | `237aafb54142a0769ec94ae3549279bfe920ae7e6a189791c38e91134d97c34c` |
-| `Archipielago-9.pck` | `39c990cfc003a687fbbc8615e45aa573c48cc756c8df11ee4c68bd25a850b3e1` |
+| `Archipielago-6.pck` | `a8ea4b8cde003c74eac27a6bed27328fabb47ab045202eea53803bcf706b0959` |
+| `Archipielago-7.pck` | `f7e93fc82196a186bdffe873525d29dc718147d007d99255c7c53cec543614b4` |
+| `Archipielago-8.pck` | `c89d9caefe8c305e8e6433ebc3eb8a670e835c9914e5e9c1ff3f3d4ac2c63ad3` |
+| `Archipielago-9.pck` | `b2c3dd20894159e06155f2124393f721470a8746021e386a95cd33e0f23e90e8` |
 
 El `.exe` es el oficial de Godot 4.8 para juegos exportados, sin cambios.
 
