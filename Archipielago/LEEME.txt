@@ -1,4 +1,4 @@
-ARCHIPIÉLAGO, VERSIÓN 0.5.17
+ARCHIPIÉLAGO, VERSIÓN 0.5.17.1
 
 Descomprimí toda la carpeta y abrí Archipielago.exe. Si Windows avisa que no
 conoce al autor, elegí "Más información" y "Ejecutar de todas formas".
@@ -7,8 +7,7 @@ Cuando hay una versión nueva, el menú muestra "Actualizar a la versión...". L
 partidas y los ajustes quedan como están.
 
 "Jugar" pregunta si es solo, en pantalla dividida o para compartir, y en cuál de
-los cuatro mundos. El Mundo 1 es la partida que ya tenías. Los nuevos arrancan de
-cero: sin vehículos ni casas armadas.
+los cuatro mundos. Todos arrancan de cero: sin vehículos ni casas armadas.
 
 Para jugar con amigos en tu partida: "Jugar" y "Compartir con amigos por la red", o
 Esc y "Compartir partida". Ellos entran con "Entrar a la partida de un amigo".
