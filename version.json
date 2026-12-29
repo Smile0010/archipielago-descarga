@@ -1,24 +1,24 @@
 {
   "formato": 1,
-  "version": "0.5.12.1",
-  "commit": "f38f0c5261b0e01d4f3a6bd3ce4f5275b4f82bf2",
+  "version": "0.5.13",
+  "commit": "7abb3c9a0d456ec816a5080597eeb0e6acb7ca94",
   "huella": "078b90130a648d0e65bbb2ed0ca536c9e0d2155d00a72b772b731cfef9a426e3",
-  "novedades": "Los personajes caminan con la espalda derecha y corren apenas inclinados. Si tenés la 0.5.12 se bajan unos 12 MB. Se puede jugar con alguien que todavía tenga la 0.5.12.",
+  "novedades": "El Lobizón ya no atraviesa las paredes: con la puerta cerrada no te lastima. Niebla baja en el Pantano, tres personajes rehechos y cada pirata con su cara. Si tenés la 0.5.12.1 se bajan unos 250 MB. Se puede jugar con alguien que todavía tenga la 0.5.12.",
   "archivos": [
     {
       "nombre": "Archipielago.pck",
-      "bytes": 11766784,
-      "sha256": "a003f6f642309b49e7f27ab2fed5b62ac576034cf04d8b086fb356bc92537cf9"
+      "bytes": 12504044,
+      "sha256": "79d78b7245681df00b7ec6b4bd552c3b37a7b0734b24eb3ad31aab10e4857d31"
     },
     {
       "nombre": "Archipielago-2.pck",
-      "bytes": 75447936,
-      "sha256": "4de2ab549c8c23f16be29a9089ae4304a337a2f669c694bea64d3fb78abd04dc"
+      "bytes": 75454912,
+      "sha256": "bdd653427b5cea6b19f9557892aa71fe2a2a1a0f7b63d7bd1701b87ba507c567"
     },
     {
       "nombre": "Archipielago-3.pck",
-      "bytes": 88319032,
-      "sha256": "d4bbd1e94dc342a3841da9e271ed3efa10746a89f1c860619026fd5d0d40cca6"
+      "bytes": 87251988,
+      "sha256": "3e34e5a63445e14c42efe0032017d0c9e92e0a8b20804230e24ce9ff168ba87f"
     },
     {
       "nombre": "Archipielago-4.pck",
@@ -32,8 +32,8 @@
     },
     {
       "nombre": "Archipielago-6.pck",
-      "bytes": 84749984,
-      "sha256": "1027acf4fc7d386066275520a85f7a9f63090f1b15c166b83b5ec14929567862"
+      "bytes": 85165428,
+      "sha256": "21533056dc4e13c06717778926d3c521ccb1eaca04457030f48f0d73f485f1e9"
     },
     {
       "nombre": "Archipielago-7.pck",
@@ -47,8 +47,8 @@
     }
   ],
   "servidor": {
-    "bytes": 82135396,
-    "sha256": "b8b9ce40ba86bc81f9b454aa59cdfc6e2bdb9d6b91fc7fa0e5b7202cd68d31d3",
+    "bytes": 82165696,
+    "sha256": "581fa30e4d5b10f574869b56662109fff1fc974245d226eccf9e7a104b47cad3",
     "motor": "4.8.0.stable"
   }
 }
