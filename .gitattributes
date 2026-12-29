@@ -1,3 +1,5 @@
 * -text
 
 /Servidor export-ignore
+
+/.github export-ignore

@@ -1,0 +1,52 @@
+# Baja lo publicado en una máquina Windows limpia y prueba que abra y ande. No sube ni cambia nada.
+name: Probar en Windows
+on:
+  push:
+    branches: [main]
+    paths: [version.json, .github/workflows/probar-windows.yml]
+permissions:
+  contents: read
+jobs:
+  probar:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - name: Bajar el zip como lo baja un jugador
+        run: |
+          curl.exe -sSL --retry 3 -o m.zip "https://github.com/$env:GITHUB_REPOSITORY/archive/$env:GITHUB_SHA.zip"
+          Expand-Archive m.zip -DestinationPath .
+          Move-Item "archipielago-descarga-$env:GITHUB_SHA" juego
+          Get-ChildItem juego/Archipielago | Format-Table Length, Name
+      - name: Los archivos son los que dice el README
+        run: |
+          $mal = 0; $n = 0
+          foreach ($l in Get-Content juego/README.md) {
+            if ($l -match '^\| `([^`]+)` \| `([0-9a-f]{64})` \|') {
+              $a = $Matches[1]; $h = $Matches[2]; $n++
+              if ((Get-FileHash "juego/Archipielago/$a").Hash -ne $h) { $mal++; "DISTINTO $a" }
+            }
+          }
+          "$n archivos comparados, $mal distintos"; if ($mal -or -not $n) { exit 1 }
+      - name: Qué dice Windows Defender
+        continue-on-error: true
+        run: |
+          Get-MpComputerStatus | Format-List AMServiceEnabled, AntivirusEnabled, RealTimeProtectionEnabled, AntivirusSignatureVersion
+          & "$env:ProgramFiles\Windows Defender\MpCmdRun.exe" -Scan -ScanType 3 -File "$PWD\juego\Archipielago" -DisableRemediation
+          "código $LASTEXITCODE (0: nada, 2: encontró algo o no pudo)"
+      - name: Abrir el juego y correr sus pruebas
+        run: |
+          $malas = 0; $d = "$PWD\juego\Archipielago"
+          foreach ($p in 'sim', 'maquinas', 'mundos', 'cavado', 'actualizar') {
+            $s = "$PWD\$p.txt"; $e = "$PWD\$p.err.txt"; $t = Get-Date
+            $x = Start-Process "$d\Archipielago.exe" -WorkingDirectory $d -ArgumentList '--headless', '--audio-driver', 'Dummy', '--', "--prueba-$p" -PassThru -RedirectStandardOutput $s -RedirectStandardError $e
+            $null = $x.Handle
+            $bien = $x.WaitForExit(420000); if (-not $bien) { $x.Kill() }
+            $txt = @(Get-Content $s -Encoding utf8) + @(Get-Content $e -Encoding utf8)
+            "== $p : código $($x.ExitCode), $([int]((Get-Date) - $t).TotalSeconds) s, terminó=$bien, $($txt.Count) líneas"
+            $txt | Where-Object { $_ -match 'Fallas|FALLA|SCRIPT ERROR|crash|Voxel|En uso|Aviso' } | Select-Object -First 25
+            if (-not $bien -or $x.ExitCode -ne 0 -or ($txt -match 'FALLA |SCRIPT ERROR|crash|No cargó Voxel')) { $malas++; $txt | Select-Object -Last 25 }
+          }
+          "pruebas con problemas: $malas"; if ($malas) { exit 1 }
