@@ -1,19 +1,52 @@
-# Archipiélago: versión de prueba 0.5.13
+# Archipiélago: versión de prueba 0.5.15
 
 ### [Descargar para Windows](https://github.com/Smile0010/archipielago-descarga/archive/refs/heads/main.zip)
 
-Son unos 479 MB. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
+Son unos 560 MB. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
 
 Es una versión de prueba de un juego de supervivencia: una pradera, una costa hundida y un desierto de vidrio para recorrer, juntar materiales, fabricar, cocinar, domesticar criaturas y construir casas. Hay cofres, un kart y una balsa, máquinas para hacer caminos y pantalla dividida para dos. También tiene combate, un dungeon con su jefe, día y noche, criaturas nocturnas, tormentas, una guía de objetos y una pista para probar todos los vehículos, que se abre desde el menú.
 
-**Lo nuevo en la 0.5.13:**
+**Lo nuevo en la 0.5.15:**
+
+- **Si te desconectás volando,** al volver bajás en paracaídas. Antes volvías cayendo, morías y perdías la mochila.
+- **La campana de la arena** ya no dice que hay una pelea a todo el que entra.
+- **Los choques de la camioneta, la avioneta y la hormigonera** siguen la forma de los modelos nuevos.
+- **Los dobles del puma espejismo** ya no muestran un cuerpo blanco abajo del efecto.
+- **El velero:** los asientos de adelante y el salvavidas quedan en su lugar.
+- **Los diez pescados, el gajo, el nudo de raíz y la maleza del faro** están rehechos, con las medidas de siempre.
+- **El campamento** anda más fluido: los vehículos estacionados cuestan menos (en la laptop, de 43 a 46 FPS).
+- **El Lobizón y el aguará hondo** caen mejor al morir.
+
+**Y todo lo de la 0.5.14, que no se publicó aparte:**
+
+- **Más enemigos rodean las paredes.** Los pumas, los escorpiones, los aguarás y los jabalíes buscan por dónde llegar y ya no lastiman a través de una pared.
+- **El Lobizón** ya no asoma los brazos por la pared cuando no puede entrar.
+- **Entrar a un faro por primera vez** ya no traba el juego dos segundos.
+- **Los piratas** ya no se traban contra los cañones: si subís a la cubierta de atrás, te siguen todos.
+- **El velero** tiene el casco abierto y te podés parar adentro.
+- **La lancha y la balsa:** cambió dónde se sienta el que maneja.
+- **Arreglos:** un Lobizón ya no empuja a otro a través de una pared, la bolsa de quien muere en un faro espera en la puerta si se cierra la partida, los vehículos de prueba quedan en su lugar y el globo del Farero no se hunde cuando suelta la canasta.
+
+**Lo que cambió de aspecto:**
+
+- **16 criaturas rehechas**, con la estatura de siempre. Ya no queda ninguna con el modelo viejo.
+- **Cómo se mueven:** el puma cae al morir, la perdiz y el pato vuelan con alas de verdad, y el ñandú y el pato llegan al piso al comer.
+- **16 armas y herramientas y 9 vehículos rehechos**, con las medidas de antes. También el velero, la canasta del globo y la tabla de surf.
+- **El inventario** muestra fotos de cada cosa en vez de dibujitos.
+- **Posturas nuevas:** las armas casi no atraviesan el cuerpo y las manos cierran sobre los volantes.
+- **La niebla del Pantano** se funde mejor con los árboles y ya no hace cortes ni puntitos.
+- **La barra de vida de los dragones** queda siempre arriba de la cabeza.
+
+Para jugar juntos, todos y el servidor tienen que tener la 0.5.15. Si tenés la 0.5.13 se bajan unos 390 MB, aunque el menú diga 584. Las partidas se abren igual.
+
+**De la 0.5.13:**
 
 - **El Lobizón ya no atraviesa las paredes.** Las rodea y busca por dónde entrar. Con la puerta cerrada no te lastima, y si la dejás abierta, entra.
 - **Niebla en el Pantano de la Pradera.** Es baja y te tapa hasta la cintura. Es más cerrada de noche y al amanecer, afloja al mediodía, y el viento fuerte se la lleva. No entra a las casas.
 - **Personajes para elegir:** el jardinero, el de la camisa azul y el de la camisa a rayas están rehechos, con la estatura de siempre. Con el del sombrero, la ninja y la exploradora, ya son los seis nuevos.
 - **Piratas:** cada uno muestra su propia cara en la barra de vida. Antes compartían una.
 
-Si tenés la 0.5.12.1 se bajan unos 250 MB, aunque el menú diga más. Se puede jugar con alguien que todavía tenga la 0.5.12, y las partidas se abren igual.
+Si tenés la 0.5.12.1 se bajan unos 250 MB, aunque el menú diga más. Las partidas se abren igual.
 
 **De la 0.5.12:**
 
@@ -46,10 +79,9 @@ Si tenés la 0.5.12.1 se bajan unos 250 MB, aunque el menú diga más. Se puede 
 
 - La primera entrada prepara los gráficos: en una PC con video integrado tarda unos dos minutos, igual que antes.
 - La primera vez que se entra a cada faro el juego se puede trabar unos 2 o 3 segundos.
-- Para jugar juntos, todos y el servidor tienen que tener la 0.5.12 o una posterior.
 - Estas versiones no se probaron en Windows antes de publicarlas. Si algo falla, contanos qué estabas haciendo.
 
-**Para actualizar:** si tenés la 0.5.4 o una posterior, abrí el juego y tocá **Actualizar a la versión 0.5.13**, arriba a la derecha del menú. Baja hasta 485 MB. Las versiones anteriores a la 0.5.4 no traen ese botón: bajá el zip. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
+**Para actualizar:** si tenés la 0.5.4 o una posterior, abrí el juego y tocá **Actualizar a la versión 0.5.15**, arriba a la derecha del menú. Baja hasta 584 MB. Las versiones anteriores a la 0.5.4 no traen ese botón: bajá el zip. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
 
 **La primera vez que entrás a la isla** puede tardar varios segundos con el cartel "Entrando a la isla…". Es normal.
 
@@ -80,14 +112,15 @@ Para comprobar que los archivos son los originales, estos son sus SHA-256. En Po
 | Archivo | SHA-256 |
 |---|---|
 | `Archipielago.exe` | `582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb` |
-| `Archipielago.pck` | `79d78b7245681df00b7ec6b4bd552c3b37a7b0734b24eb3ad31aab10e4857d31` |
-| `Archipielago-2.pck` | `bdd653427b5cea6b19f9557892aa71fe2a2a1a0f7b63d7bd1701b87ba507c567` |
+| `Archipielago.pck` | `3ef06e54720b4c96b5218864e18daa555c003d92e617852e1f6d8ebf5900ca3f` |
+| `Archipielago-2.pck` | `81d4b4fbf8afa822fa56625da59ae05848115a2c52f04ee29c70955a8c22e30c` |
 | `Archipielago-3.pck` | `3e34e5a63445e14c42efe0032017d0c9e92e0a8b20804230e24ce9ff168ba87f` |
 | `Archipielago-4.pck` | `63904b15189047c4179581282ba3513f11e9c4d0aa6bce7f5cb2d0aef7f3b0c3` |
 | `Archipielago-5.pck` | `29fadb3ad21519779473f7f68ee042e747565192b9999117dc3aa3f8192f28ba` |
-| `Archipielago-6.pck` | `21533056dc4e13c06717778926d3c521ccb1eaca04457030f48f0d73f485f1e9` |
-| `Archipielago-7.pck` | `000cfeb8913e46c4c97dce1623592e819d3dd701a81ec56ba4c1fc283ab779b8` |
-| `Archipielago-8.pck` | `f61b091686f1e2684b749a3783222da870dde72c644590eba7c021a453c8b395` |
+| `Archipielago-6.pck` | `668bda57e340b94c8caf6b0e2107e519a184c1e12a5e3e705d0bdb7514a6610e` |
+| `Archipielago-7.pck` | `e23ae9aba364f58c43385f2ec3496d395f20e3a2127747082b322e1dacea6826` |
+| `Archipielago-8.pck` | `237aafb54142a0769ec94ae3549279bfe920ae7e6a189791c38e91134d97c34c` |
+| `Archipielago-9.pck` | `39c990cfc003a687fbbc8615e45aa573c48cc756c8df11ee4c68bd25a850b3e1` |
 
 El `.exe` es el oficial de Godot 4.8 para juegos exportados, sin cambios.
 
