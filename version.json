@@ -1,14 +1,14 @@
 {
   "formato": 1,
-  "version": "0.5.17.1",
-  "commit": "5f1729b4b68992bc96a8ac18007df97283a55ba0",
+  "version": "0.5.17.2",
+  "commit": "a0df31c18ec65500508572c327631c32db93eb0a",
   "huella": "bb941c5b0f0192372f559fb1af17d77695cfc99a509538463c204f170b9bad58",
-  "novedades": "Dos arreglos en los túneles: al bajarte de un vehículo adentro quedás en el túnel, y la cámara ya no se sale al ir marcha atrás. También un ajuste en los mundos guardados. Se puede jugar con alguien que tenga la 0.5.17. Desde esa versión se bajan unos 13 MB.",
+  "novedades": "Arregla que en un mundo nuevo sin ningún vehículo quedabas quieto para siempre si algo te volteaba, o al nadar, trepar o colgarte. Se puede jugar con alguien que tenga la 0.5.17 o la 0.5.17.1. Desde esas versiones se bajan unos 13 MB.",
   "archivos": [
     {
       "nombre": "Archipielago.pck",
-      "bytes": 12949108,
-      "sha256": "4e02bba77690dc2cc6fb788597d05e2f894bde46a84f7919fcc65d24c9a46a97"
+      "bytes": 12949844,
+      "sha256": "0ea07cad99e26fa7c02c809e7cd55e60e448046893a06c9bcfb72c37b450b874"
     },
     {
       "nombre": "Archipielago-2.pck",
@@ -52,8 +52,8 @@
     }
   ],
   "servidor": {
-    "bytes": 82503388,
-    "sha256": "75322b5d3844a457cf111ea43faf7e988259e0731d19845dccc2bb637fb3352d",
+    "bytes": 82504108,
+    "sha256": "d79d52824fc3221376566bfd8574480b559468b59ff97c6cf3c9d12d75d0017d",
     "motor": "4.8.0.stable+voxel-1.7"
   }
 }
