@@ -1,10 +1,17 @@
-# Archipiélago: versión de prueba 0.5.15
+# Archipiélago: versión de prueba 0.5.15.1
 
 ### [Descargar para Windows](https://github.com/Smile0010/archipielago-descarga/archive/refs/heads/main.zip)
 
 Son unos 560 MB. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
 
 Es una versión de prueba de un juego de supervivencia: una pradera, una costa hundida y un desierto de vidrio para recorrer, juntar materiales, fabricar, cocinar, domesticar criaturas y construir casas. Hay cofres, un kart y una balsa, máquinas para hacer caminos y pantalla dividida para dos. También tiene combate, un dungeon con su jefe, día y noche, criaturas nocturnas, tormentas, una guía de objetos y una pista para probar todos los vehículos, que se abre desde el menú.
+
+**Lo nuevo en la 0.5.15.1:** caminata nueva y tres arreglos. Si tenés la 0.5.15 se bajan unos 180 MB, aunque el menú diga 584. Se puede jugar con alguien que tenga la 0.5.15.
+
+- Los seis personajes caminan, trotan y corren con movimientos capturados de personas reales, sin las piernas abiertas.
+- Las manos agarran de verdad las armas, las herramientas, los volantes y la barra del dragón: los dedos cierran sobre el mango en los seis personajes.
+- Al saltar desde parado el personaje va derecho, no como sentado en el aire.
+- El juego se cierra menos seguido por una falla del motor con el sonido.
 
 **Lo nuevo en la 0.5.15:**
 
@@ -81,7 +88,7 @@ Si tenés la 0.5.12.1 se bajan unos 250 MB, aunque el menú diga más. Las parti
 - La primera vez que se entra a cada faro el juego se puede trabar unos 2 o 3 segundos.
 - Estas versiones no se probaron en Windows antes de publicarlas. Si algo falla, contanos qué estabas haciendo.
 
-**Para actualizar:** si tenés la 0.5.4 o una posterior, abrí el juego y tocá **Actualizar a la versión 0.5.15**, arriba a la derecha del menú. Baja hasta 584 MB. Las versiones anteriores a la 0.5.4 no traen ese botón: bajá el zip. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
+**Para actualizar:** si tenés la 0.5.4 o una posterior, abrí el juego y tocá **Actualizar a la versión 0.5.15.1**, arriba a la derecha del menú. Baja hasta 584 MB. Las versiones anteriores a la 0.5.4 no traen ese botón: bajá el zip. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
 
 **La primera vez que entrás a la isla** puede tardar varios segundos con el cartel "Entrando a la isla…". Es normal.
 
@@ -112,12 +119,12 @@ Para comprobar que los archivos son los originales, estos son sus SHA-256. En Po
 | Archivo | SHA-256 |
 |---|---|
 | `Archipielago.exe` | `582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb` |
-| `Archipielago.pck` | `3ef06e54720b4c96b5218864e18daa555c003d92e617852e1f6d8ebf5900ca3f` |
-| `Archipielago-2.pck` | `81d4b4fbf8afa822fa56625da59ae05848115a2c52f04ee29c70955a8c22e30c` |
+| `Archipielago.pck` | `e2babc3baa7cca261fb587f1148aad7d756c1eac29ca7c52eca8de397ae6bf18` |
+| `Archipielago-2.pck` | `b543e42eb563187f555e98c8f16dff3af5af637d4b0229975f1d6fa347fa49da` |
 | `Archipielago-3.pck` | `3e34e5a63445e14c42efe0032017d0c9e92e0a8b20804230e24ce9ff168ba87f` |
 | `Archipielago-4.pck` | `63904b15189047c4179581282ba3513f11e9c4d0aa6bce7f5cb2d0aef7f3b0c3` |
 | `Archipielago-5.pck` | `29fadb3ad21519779473f7f68ee042e747565192b9999117dc3aa3f8192f28ba` |
-| `Archipielago-6.pck` | `668bda57e340b94c8caf6b0e2107e519a184c1e12a5e3e705d0bdb7514a6610e` |
+| `Archipielago-6.pck` | `b981a234e9931f104ea99b2708edd244710667abace707bb8d7bdbdf221111f9` |
 | `Archipielago-7.pck` | `e23ae9aba364f58c43385f2ec3496d395f20e3a2127747082b322e1dacea6826` |
 | `Archipielago-8.pck` | `237aafb54142a0769ec94ae3549279bfe920ae7e6a189791c38e91134d97c34c` |
 | `Archipielago-9.pck` | `39c990cfc003a687fbbc8615e45aa573c48cc756c8df11ee4c68bd25a850b3e1` |
