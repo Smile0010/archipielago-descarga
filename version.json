@@ -1,19 +1,19 @@
 {
   "formato": 1,
-  "version": "0.5.15",
-  "commit": "b2630faac41bacec8facaebd1ced17439a3ef85d",
+  "version": "0.5.15.1",
+  "commit": "310b40ff7b6ee9e3cbe1259b79c23a2a05326f4f",
   "huella": "078b90130a648d0e65bbb2ed0ca536c9e0d2155d00a72b772b731cfef9a426e3",
-  "novedades": "Criaturas, armas, vehículos y pescados con aspecto nuevo, inventario con fotos, más enemigos que rodean las paredes y faros que ya no se traban al entrar. Si te desconectás volando, volvés en paracaídas y no perdés la mochila. Para jugar juntos, todos y el servidor tienen que pasar a esta versión. Desde la 0.5.13 se bajan unos 390 MB.",
+  "novedades": "Caminata y carrera nuevas, con movimientos de personas reales. Las manos agarran de verdad las armas, las herramientas y los volantes. El salto desde parado va derecho y el juego se cierra menos seguido por el sonido. Se puede jugar con alguien que tenga la 0.5.15. Desde esa versión se bajan unos 180 MB.",
   "archivos": [
     {
       "nombre": "Archipielago.pck",
-      "bytes": 12630628,
-      "sha256": "3ef06e54720b4c96b5218864e18daa555c003d92e617852e1f6d8ebf5900ca3f"
+      "bytes": 12685012,
+      "sha256": "e2babc3baa7cca261fb587f1148aad7d756c1eac29ca7c52eca8de397ae6bf18"
     },
     {
       "nombre": "Archipielago-2.pck",
-      "bytes": 81355196,
-      "sha256": "81d4b4fbf8afa822fa56625da59ae05848115a2c52f04ee29c70955a8c22e30c"
+      "bytes": 81367516,
+      "sha256": "b543e42eb563187f555e98c8f16dff3af5af637d4b0229975f1d6fa347fa49da"
     },
     {
       "nombre": "Archipielago-3.pck",
@@ -32,8 +32,8 @@
     },
     {
       "nombre": "Archipielago-6.pck",
-      "bytes": 87327004,
-      "sha256": "668bda57e340b94c8caf6b0e2107e519a184c1e12a5e3e705d0bdb7514a6610e"
+      "bytes": 87298716,
+      "sha256": "b981a234e9931f104ea99b2708edd244710667abace707bb8d7bdbdf221111f9"
     },
     {
       "nombre": "Archipielago-7.pck",
@@ -52,8 +52,8 @@
     }
   ],
   "servidor": {
-    "bytes": 82220656,
-    "sha256": "a506db3b1cd72987195c81ae523d57bf0746c780bb38742b9d993b440d45911d",
+    "bytes": 82274976,
+    "sha256": "49eeb9af0d4b8d6a2e2d94e41c0dbde78774635a3b6d9b22e7780c69f3cdfb72",
     "motor": "4.8.0.stable"
   }
 }
