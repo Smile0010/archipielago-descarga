@@ -13,7 +13,7 @@ Es una versión de prueba de un juego de supervivencia: una pradera, una costa h
   - No se puede cavar cerca de casas, talleres, pueblos, ruinas, caminos, faros ni nidos de dragones.
   - Lo que queda tirado en un túnel que se derrumba aparece arriba.
 - **Menú más corto.** "Jugar" pregunta si es solo, en pantalla dividida o para compartir, y en cuál de los cuatro mundos.
-- **Los mundos nuevos arrancan de cero,** sin vehículos ni casas armadas. La partida que ya tenían queda como Mundo 1, igual que estaba.
+- **Los mundos nuevos arrancan de cero,** sin vehículos ni casas armadas.
 - **El kart y la balsa** ahora se pueden fabricar.
 - **Voces nuevas:** quejidos y esfuerzos propios de cada personaje, gritos y risa de la Capitana y murmullo de los vecinos.
 - **"Preparando los gráficos"** avisa que hay que esperar solo la primera vez, o si cambia la versión, la calidad o la placa.
@@ -70,7 +70,7 @@ Es una versión de prueba de un juego de supervivencia: una pradera, una costa h
 - **La niebla del Pantano** se funde mejor con los árboles y ya no hace cortes ni puntitos.
 - **La barra de vida de los dragones** queda siempre arriba de la cabeza.
 
-Para jugar juntos, todos y el servidor tienen que tener la 0.5.17. Las partidas se abren igual.
+Para jugar juntos, todos y el servidor tienen que tener la 0.5.17.
 
 **De la 0.5.13:**
 
@@ -114,7 +114,7 @@ Si tenés la 0.5.12.1 se bajan unos 250 MB, aunque el menú diga más. Las parti
 - La primera vez que se entra a cada faro el juego se puede trabar unos 2 o 3 segundos.
 - Estas versiones no se probaron en Windows antes de publicarlas. Si algo falla, contanos qué estabas haciendo.
 
-**Para actualizar:** esta vez hay que instalar de nuevo, una sola vez, porque la 0.5.17 trae un archivo nuevo para los túneles. Bajá el zip de arriba y extraelo en una carpeta nueva. Las partidas y los ajustes se conservan. Desde la próxima vuelve a alcanzar con el botón **Actualizar** del menú. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
+**Para actualizar:** esta vez hay que instalar de nuevo, una sola vez, porque la 0.5.17 trae un archivo nuevo para los túneles. Bajá el zip de arriba y extraelo en una carpeta nueva. Los ajustes se conservan. Desde la próxima vuelve a alcanzar con el botón **Actualizar** del menú. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
 
 **La primera vez que entrás a la isla** puede tardar varios segundos con el cartel "Entrando a la isla…". Es normal.
 

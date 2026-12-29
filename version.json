@@ -3,7 +3,7 @@
   "version": "0.5.17",
   "commit": "859b332cbfdc4e6cf3af15099dc1f07e894abfc1",
   "huella": "bb941c5b0f0192372f559fb1af17d77695cfc99a509538463c204f170b9bad58",
-  "novedades": "Túneles en la montaña y una tuneladora que los refuerza, menú más corto con cuatro mundos y voces nuevas. Esta vez hay que instalar de nuevo, una sola vez: bajá el zip de la página y extraelo en una carpeta nueva. Las partidas se conservan. Todos y el servidor tienen que pasar a esta versión.",
+  "novedades": "Túneles en la montaña y una tuneladora que los refuerza, menú más corto con cuatro mundos y voces nuevas. Esta vez hay que instalar de nuevo, una sola vez: bajá el zip de la página y extraelo en una carpeta nueva. Todos y el servidor tienen que pasar a esta versión.",
   "archivos": [
     {
       "nombre": "Archipielago.pck",
