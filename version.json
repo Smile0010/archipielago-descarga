@@ -1,19 +1,19 @@
 {
   "formato": 1,
-  "version": "0.5.13",
-  "commit": "7abb3c9a0d456ec816a5080597eeb0e6acb7ca94",
+  "version": "0.5.15",
+  "commit": "b2630faac41bacec8facaebd1ced17439a3ef85d",
   "huella": "078b90130a648d0e65bbb2ed0ca536c9e0d2155d00a72b772b731cfef9a426e3",
-  "novedades": "El Lobizón ya no atraviesa las paredes: con la puerta cerrada no te lastima. Niebla baja en el Pantano, tres personajes rehechos y cada pirata con su cara. Si tenés la 0.5.12.1 se bajan unos 250 MB. Se puede jugar con alguien que todavía tenga la 0.5.12.",
+  "novedades": "Criaturas, armas, vehículos y pescados con aspecto nuevo, inventario con fotos, más enemigos que rodean las paredes y faros que ya no se traban al entrar. Si te desconectás volando, volvés en paracaídas y no perdés la mochila. Para jugar juntos, todos y el servidor tienen que pasar a esta versión. Desde la 0.5.13 se bajan unos 390 MB.",
   "archivos": [
     {
       "nombre": "Archipielago.pck",
-      "bytes": 12504044,
-      "sha256": "79d78b7245681df00b7ec6b4bd552c3b37a7b0734b24eb3ad31aab10e4857d31"
+      "bytes": 12630628,
+      "sha256": "3ef06e54720b4c96b5218864e18daa555c003d92e617852e1f6d8ebf5900ca3f"
     },
     {
       "nombre": "Archipielago-2.pck",
-      "bytes": 75454912,
-      "sha256": "bdd653427b5cea6b19f9557892aa71fe2a2a1a0f7b63d7bd1701b87ba507c567"
+      "bytes": 81355196,
+      "sha256": "81d4b4fbf8afa822fa56625da59ae05848115a2c52f04ee29c70955a8c22e30c"
     },
     {
       "nombre": "Archipielago-3.pck",
@@ -32,23 +32,28 @@
     },
     {
       "nombre": "Archipielago-6.pck",
-      "bytes": 85165428,
-      "sha256": "21533056dc4e13c06717778926d3c521ccb1eaca04457030f48f0d73f485f1e9"
+      "bytes": 87327004,
+      "sha256": "668bda57e340b94c8caf6b0e2107e519a184c1e12a5e3e705d0bdb7514a6610e"
     },
     {
       "nombre": "Archipielago-7.pck",
-      "bytes": 53486576,
-      "sha256": "000cfeb8913e46c4c97dce1623592e819d3dd701a81ec56ba4c1fc283ab779b8"
+      "bytes": 72364444,
+      "sha256": "e23ae9aba364f58c43385f2ec3496d395f20e3a2127747082b322e1dacea6826"
     },
     {
       "nombre": "Archipielago-8.pck",
-      "bytes": 77087196,
-      "sha256": "f61b091686f1e2684b749a3783222da870dde72c644590eba7c021a453c8b395"
+      "bytes": 76260392,
+      "sha256": "237aafb54142a0769ec94ae3549279bfe920ae7e6a189791c38e91134d97c34c"
+    },
+    {
+      "nombre": "Archipielago-9.pck",
+      "bytes": 77448796,
+      "sha256": "39c990cfc003a687fbbc8615e45aa573c48cc756c8df11ee4c68bd25a850b3e1"
     }
   ],
   "servidor": {
-    "bytes": 82165696,
-    "sha256": "581fa30e4d5b10f574869b56662109fff1fc974245d226eccf9e7a104b47cad3",
+    "bytes": 82220656,
+    "sha256": "a506db3b1cd72987195c81ae523d57bf0746c780bb38742b9d993b440d45911d",
     "motor": "4.8.0.stable"
   }
 }
