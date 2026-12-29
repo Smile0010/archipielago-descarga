@@ -39,7 +39,7 @@ jobs:
       - name: Abrir el juego y correr sus pruebas
         run: |
           $malas = 0; $d = "$PWD\juego\Archipielago"
-          foreach ($p in 'sim', 'maquinas', 'mundos', 'cavado', 'actualizar') {
+          foreach ($p in 'sim', 'maquinas', 'cavado', 'actualizar') {
             $s = "$PWD\$p.txt"; $e = "$PWD\$p.err.txt"; $t = Get-Date
             $x = Start-Process "$d\Archipielago.exe" -WorkingDirectory $d -ArgumentList '--headless', '--audio-driver', 'Dummy', '--', "--prueba-$p" -PassThru -RedirectStandardOutput $s -RedirectStandardError $e
             $null = $x.Handle
@@ -50,3 +50,18 @@ jobs:
             if (-not $bien -or $x.ExitCode -ne 0 -or ($txt -match 'FALLA |SCRIPT ERROR|crash|No cargó Voxel')) { $malas++; $txt | Select-Object -Last 25 }
           }
           "pruebas con problemas: $malas"; if ($malas) { exit 1 }
+      - name: Abrir el juego con una partida vieja inventada
+        if: always()
+        run: |
+          $u = "$env:APPDATA\Godot\app_userdata\Archipiélago - prueba técnica"; $d = "$PWD\juego\Archipielago"
+          Remove-Item "$u\mundos_revisados" -ErrorAction SilentlyContinue
+          New-Item -ItemType Directory -Force "$u\mundos" | Out-Null
+          curl.exe -sSL --retry 3 -o "$u\mundos\local.dat" "https://raw.githubusercontent.com/$env:GITHUB_REPOSITORY/$env:GITHUB_SHA/.github/partida-vieja.dat"
+          $h = (Get-FileHash "$u\mundos\local.dat").Hash
+          $x = Start-Process "$d\Archipielago.exe" -WorkingDirectory $d -ArgumentList '--headless', '--audio-driver', 'Dummy' -PassThru -RedirectStandardOutput v.txt -RedirectStandardError ve.txt
+          Start-Sleep 30; $viva = -not $x.HasExited; if ($viva) { $x.Kill() }
+          $c = @(Get-ChildItem "$u\mundos_borrados" -Filter *.dat -ErrorAction SilentlyContinue | Where-Object { (Get-FileHash $_.FullName).Hash -eq $h })
+          $sigue = Test-Path "$u\mundos\local.dat"
+          "abierto a los 30 s: $viva; sigue en su lugar: $sigue; copias enteras: $($c.Count)"
+          Get-Content v.txt, ve.txt -Encoding utf8 | Select-Object -Last 15
+          if (-not $viva -or $sigue -or $c.Count -ne 1) { exit 1 }
