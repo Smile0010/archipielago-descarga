@@ -20,12 +20,12 @@ jobs:
           Expand-Archive m.zip -DestinationPath .
           Move-Item "archipielago-descarga-$env:GITHUB_SHA" juego
           Get-ChildItem juego/Archipielago | Format-Table Length, Name
-      - name: Los archivos son los que dice el README
+      - name: Los archivos son los publicados
         run: |
           $mal = 0; $n = 0
-          foreach ($l in Get-Content juego/README.md) {
-            if ($l -match '^\| `([^`]+)` \| `([0-9a-f]{64})` \|') {
-              $a = $Matches[1]; $h = $Matches[2]; $n++
+          foreach ($l in Get-Content juego/.github/archivos.sha256) {
+            if ($l -match '^([0-9a-f]{64})  (.+)$') {
+              $h = $Matches[1]; $a = $Matches[2]; $n++
               if ((Get-FileHash "juego/Archipielago/$a").Hash -ne $h) { $mal++; "DISTINTO $a" }
             }
           }
