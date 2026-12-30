@@ -1,4 +1,4 @@
-ARCHIPIÉLAGO, VERSIÓN 0.5.18
+ARCHIPIÉLAGO, VERSIÓN 0.5.19
 
 Descomprimí toda la carpeta y abrí Archipielago.exe. Si Windows avisa que no
 conoce al autor, elegí "Más información" y "Ejecutar de todas formas".

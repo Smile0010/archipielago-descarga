@@ -3,7 +3,7 @@ name: Probar en Windows
 on:
   push:
     branches: [main]
-    paths: [version.json, .github/workflows/probar-windows.yml]
+    paths: [version2.json, .github/workflows/probar-windows.yml]
 permissions:
   contents: read
 jobs:

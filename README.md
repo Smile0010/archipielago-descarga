@@ -1,10 +1,24 @@
-# Archipiélago: versión de prueba 0.5.18
+# Archipiélago: versión de prueba 0.5.19
 
 ### [Descargar para Windows](https://github.com/Smile0010/archipielago-descarga/archive/refs/heads/main.zip)
 
-Son unos 632 MB. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
+El zip pesa unos 54 MB. La primera vez que abrís el juego baja lo demás, unos 920 MB, y necesita internet. Si se corta, sigue desde donde quedó. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
 
 Es una versión de prueba de un juego de supervivencia: una pradera, una costa hundida y un desierto de vidrio para recorrer, juntar materiales, fabricar, cocinar, domesticar criaturas y construir casas. Hay cofres, un kart y una balsa, máquinas para hacer caminos y pantalla dividida para dos. También tiene combate, un dungeon con su jefe, día y noche, criaturas nocturnas, tormentas, una guía de objetos y una pista para probar todos los vehículos, que se abre desde el menú.
+
+**Lo nuevo en la 0.5.19:**
+
+- **Dos jefes opcionales en el Otro Lado:** la Polilla del faro negro y el Leviatán, cada uno con su misión y una segunda etapa con ataques propios. Si te alejás a cargar luz, siguen lastimados un rato.
+- **Calidad Ultra, opcional y en prueba:** árboles, pasto, suelo, piedras y cielo escaneados en la Pradera y la Costa, con palmeras, mangles, corales y las calles del pueblo hundido, y agua nueva en todo el mapa. Se prende en Ajustes y vale desde la próxima vez que se abre el juego. Hace más pesada la descarga.
+- **El Tragaluz:** en la última etapa tiene un ataque nuevo, tres pisadas seguidas, y encadena los zarpazos.
+- **La mochila y los cofres:** ahora también se arrastra con el mouse, y en pantalla dividida las recetas muestran todos los materiales.
+- **Personajes:** los personajes 2 y 3 no tienen más manchas en el cuello. Al rodar, el arma no atraviesa la cabeza ni la pierna, y un golpe ya no te la hace desaparecer de la mano.
+- **La Capitana:** embiste con el sable en alto y sus botas ya no tienen manchas blancas.
+- **Los vecinos:** piden cuatro tipos nuevos de trabajo (ir a mirar un lugar, buscar algo perdido, llevar un recado y traer algo hecho), y cada uno cuenta por qué lo pide.
+- **Nilo:** tiene cuerpo de nene.
+- **Pantalla dividida:** los textos del clima, la misión y los títulos ya no se enciman.
+- **Interfaz:** la tabla del final de una guerra ya no tapa los avisos, y Ajustes no pierde la selección al cambiar la calidad.
+- **Salpicaduras:** las de peces y delfines parecen agua.
 
 **Lo nuevo en la 0.5.18:**
 
@@ -96,7 +110,7 @@ Es una versión de prueba de un juego de supervivencia: una pradera, una costa h
 - **La niebla del Pantano** se funde mejor con los árboles y ya no hace cortes ni puntitos.
 - **La barra de vida de los dragones** queda siempre arriba de la cabeza.
 
-Para jugar juntos, todos y el servidor tienen que tener la 0.5.18.
+Para jugar juntos, todos y el servidor tienen que tener la 0.5.19.
 
 **De la 0.5.13:**
 
@@ -140,7 +154,7 @@ Si tenés la 0.5.12.1 se bajan unos 250 MB, aunque el menú diga más. Las parti
 - La primera vez que se entra a cada faro el juego se puede trabar unos 2 o 3 segundos.
 - Estas versiones no se probaron en Windows antes de publicarlas. Si algo falla, contanos qué estabas haciendo.
 
-**Para actualizar:** si tenés la 0.5.17 o una posterior, abrí el juego y tocá **Actualizar a la versión 0.5.18**, arriba a la derecha del menú. Se bajan unos 550 MB, aunque el menú diga 652. Si tenés una anterior hay que instalar de nuevo, una sola vez: bajá el zip de arriba y extraelo en una carpeta nueva. Los ajustes se conservan. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
+**Para actualizar:** abrí el juego y tocá **Actualizar**, arriba a la derecha del menú. Si tenés la 0.5.18 se bajan unos 370 MB. Si tenés la 0.5.17, primero pasa a la 0.5.18 y después te ofrece la 0.5.19: hay que tocar Actualizar dos veces. Si tenés una anterior hay que instalar de nuevo, una sola vez: bajá el zip de arriba y extraelo en una carpeta nueva. Los ajustes se conservan. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
 
 **La primera vez que entrás a la isla** puede tardar varios segundos con el cartel "Entrando a la isla…". Es normal.
 
@@ -172,15 +186,7 @@ Para comprobar que los archivos son los originales, estos son sus SHA-256. En Po
 |---|---|
 | `Archipielago.exe` | `582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb` |
 | `libvoxel.windows.template_release.x86_64.dll` | `cff4fdefa8d3348860bc241ed9eb86f96d31c2e6e7da8a304c890ec018115bf0` |
-| `Archipielago.pck` | `44bf4d5cacf606ef1eff98f960b1d543eeabfcf877862050894f0592f3d3fe84` |
-| `Archipielago-2.pck` | `c0d714e987167298c874fd0396ad46e9b711302e018fe454758bcf0072359194` |
-| `Archipielago-3.pck` | `8e4753cfb17fdb79a78b367afe2f5fb748e48d2f15448102c8fa5ee173df451f` |
-| `Archipielago-4.pck` | `798d87cfde6f3582c9d2d77f3558412cbe510bd495b546402a5b5e25856121d9` |
-| `Archipielago-5.pck` | `f3a150f19edb94d0b09c1f34d58be1963211f52504ddfbab0b626983abf59809` |
-| `Archipielago-6.pck` | `20bb02673dcabc0f90947561af285df4aa34e65f641f889f62d691b79c7bee8a` |
-| `Archipielago-7.pck` | `f7e93fc82196a186bdffe873525d29dc718147d007d99255c7c53cec543614b4` |
-| `Archipielago-8.pck` | `c89d9caefe8c305e8e6433ebc3eb8a670e835c9914e5e9c1ff3f3d4ac2c63ad3` |
-| `Archipielago-9.pck` | `24d426c8377ff4297d70e22c45d92587837258f95d3b4bfd727d4319cc3e2edb` |
+| `Archipielago.pck` | `36a1b41d2b6af48291bee7215b6c75806490aa4fd14df69a178f97f37e2b84ee` |
 
 El `.exe` es el oficial de Godot 4.8 para juegos exportados, sin cambios. El `.dll` es la biblioteca [Voxel Tools](https://github.com/Zylann/godot_voxel), que hace los túneles; su licencia está en `LICENCIA-Voxel.txt`.
 
