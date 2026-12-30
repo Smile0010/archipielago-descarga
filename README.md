@@ -1,10 +1,50 @@
-# Archipiélago: versión de prueba 0.5.22
+# Archipiélago: versión de prueba 0.5.23
 
 ### [Descargar para Windows](https://github.com/Smile0010/archipielago-descarga/archive/refs/heads/main.zip)
 
-El zip pesa unos 54 MB. La primera vez que abrís el juego baja lo demás, unos 1.220 MB, y necesita internet. Si se corta, sigue desde donde quedó. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
+El zip pesa unos 54 MB. La primera vez que abrís el juego baja lo demás, unos 1.280 MB, y necesita internet. Si se corta, sigue desde donde quedó. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
 
 Es una versión de prueba de un juego de supervivencia: una pradera, una costa hundida y un desierto de vidrio para recorrer, juntar materiales, fabricar, cocinar, domesticar criaturas y construir casas. Hay cofres, un kart y una balsa, máquinas para hacer caminos y pantalla dividida para dos. También tiene combate, un dungeon con su jefe, día y noche, criaturas nocturnas, tormentas, una guía de objetos y una pista para probar todos los vehículos, que se abre desde el menú.
+
+**Lo nuevo en la 0.5.23:**
+
+- **Manejar se siente mejor:** las máquinas pesan al arrancar, el kart y el buggy derrapan, la carrocería se inclina, y hay polvo, barro, huellas, luces de noche y estelas.
+- **Vehículos y dragones suenan según lo que hacen.** También caer y volver, los remates de a dos, los faros al prenderse y los trofeos.
+- **Dieciséis escenas nuevas en la historia:** las respuestas que elegís y las misiones de a dos.
+- **Misiones de a dos:** el amigo adelantado puede ayudar, nadie pierde el premio por caer al final, y después de cada final queda algo para hacer.
+- **Mochila y cofres:** dice para qué sirve cada cosa, compara armas y se pasa todo con menos toques.
+- **Visitas a tu casa:** los vecinos que ya te conocen pasan, comentan tus trofeos y a veces dejan un regalo o una pista.
+- **Ultra:** el mar nuevo y la luz bajo el agua.
+- **Menús completos con joystick:** letras en pantalla para escribir, buscar en los cofres y todas las teclas al construir.
+- **Taller, puerto y hangar:** ves qué cambia cada mejora antes de ponerla.
+- **Lo que cuenta la historia se ve en el mapa,** la primera noche no hace esperar y hay marcas hasta las puertas.
+- **Más descubrimientos** en la costa y el desierto, con premios más variados.
+- **La música sigue por donde venía** después de una pelea y tiene segundas versiones.
+- **Armadura de cuero,** y cuatro armas con el daño emparejado.
+- **Volar en tu dragón:** pesa, toma velocidad y se puede pelear montados de a dos.
+- **Cielo y mar mejores en Alta y Media,** con las noches de luna corregidas.
+- **Cada paso de las misiones se entiende solo.**
+- **Guardia y golpe fuerte** con las armas de mano.
+- **Comida, huerta, casa y animales** que sirven también en una partida larga.
+- **Pantalla más limpia cuando hay peligro,** misiones con íconos y una ayuda que se explica una sola vez.
+- **Rocas, árboles y plantas bien apoyados en el suelo,** y piedra nítida de cerca.
+- **Asientos, baúl y adornos de los vehículos** más trabajados.
+- **Los pueblos reaccionan** si hay un dragón o una pelea cerca, y tienen día de mercado.
+- **Carreras de velero justas,** botes que aguantan el temporal y aterrizajes sin rebote.
+- **Luz bajo techo:** casas, túneles, ruinas y faros, con la vista que se acostumbra.
+- **Modo foto** desde la pausa, y una bienvenida más corta la primera vez.
+- **Cinco sucesos raros,** cada dos o tres días, con un recuerdo para la casa.
+- **Fábricas grandes sin trabas:** cientos de cintas ya no frenan a quien hospeda, y cada máquina dice por qué está parada.
+- **Construir más rápido:** buscador, últimas piezas usadas, copiar con el color, poner varias arrastrando y ver lo que está por poner el otro.
+- **A los dragones se les pega donde se los ve,** y la cámara ya no queda tapada por ellos.
+- **Efectos de fuego, magia y golpes** más claros: se ve lo que lastima y no tapan al jugador.
+- **Pueblos que se ven usados,** con su cartel, tierra pisada y cosas propias de cada región.
+- **La historia** tiene menos idas y vueltas, más voces grabadas, y los vecinos no se van en medio de una charla larga.
+- **Casas con muchos muebles** más livianas para la placa.
+- **El día de los animales:** cada uno hace su vida según la hora.
+- **Las monedas ocupan un solo lugar** de la mochila.
+- **El saludo de las fiestas** se ve unos segundos, una sola vez.
+- **El fuego del dragón montado** sale para adelante aunque vuele rápido.
 
 **Lo nuevo en la 0.5.22:**
 
@@ -185,7 +225,7 @@ Es una versión de prueba de un juego de supervivencia: una pradera, una costa h
 - **La niebla del Pantano** se funde mejor con los árboles y ya no hace cortes ni puntitos.
 - **La barra de vida de los dragones** queda siempre arriba de la cabeza.
 
-Para jugar juntos, todos y el servidor tienen que tener la 0.5.22.
+Para jugar juntos, todos y el servidor tienen que tener la 0.5.23.
 
 **De la 0.5.13:**
 
@@ -229,7 +269,7 @@ Si tenés la 0.5.12.1 se bajan unos 250 MB, aunque el menú diga más. Las parti
 - La primera vez que se entra a cada faro el juego se puede trabar unos 2 o 3 segundos.
 - Estas versiones no se probaron en Windows antes de publicarlas. Si algo falla, contanos qué estabas haciendo.
 
-**Para actualizar:** abrí el juego y tocá **Actualizar**, arriba a la derecha del menú. Si tenés la 0.5.21 se bajan unos 140 MB, y si tenés una anterior, desde la 0.5.18, algo más. Si tenés la 0.5.17, primero pasa a la 0.5.18 y después te ofrece la 0.5.22: hay que tocar Actualizar dos veces. Si tenés una más vieja hay que instalar de nuevo, una sola vez: bajá el zip de arriba y extraelo en una carpeta nueva. Los ajustes se conservan. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
+**Para actualizar:** abrí el juego y tocá **Actualizar**, arriba a la derecha del menú. Si tenés la 0.5.22 se bajan unos 140 MB, y si tenés una anterior, desde la 0.5.18, algo más. Si tenés la 0.5.17, primero pasa a la 0.5.18 y después te ofrece la 0.5.23: hay que tocar Actualizar dos veces. Si tenés una más vieja hay que instalar de nuevo, una sola vez: bajá el zip de arriba y extraelo en una carpeta nueva. Los ajustes se conservan. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
 
 **La primera vez que entrás a la isla** puede tardar varios segundos con el cartel "Entrando a la isla…". Es normal.
 
@@ -261,7 +301,7 @@ Para comprobar que los archivos son los originales, estos son sus SHA-256. En Po
 |---|---|
 | `Archipielago.exe` | `582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb` |
 | `libvoxel.windows.template_release.x86_64.dll` | `cff4fdefa8d3348860bc241ed9eb86f96d31c2e6e7da8a304c890ec018115bf0` |
-| `Archipielago.pck` | `b8f4de4490021b7ddb8aa3c0c267f773be700edd96e5ca143da7b8c260b7ea91` |
+| `Archipielago.pck` | `a44194d0d8bae3a87772d74c0685f4fb49ed2b8abd6e53bce6bfe1a57d3ba8f3` |
 
 El `.exe` es el oficial de Godot 4.8 para juegos exportados, sin cambios. El `.dll` es la biblioteca [Voxel Tools](https://github.com/Zylann/godot_voxel), que hace los túneles; su licencia está en `LICENCIA-Voxel.txt`.
 
