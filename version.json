@@ -1,39 +1,39 @@
 {
   "formato": 1,
-  "version": "0.5.17.2",
-  "commit": "a0df31c18ec65500508572c327631c32db93eb0a",
+  "version": "0.5.18",
+  "commit": "8472958d2cf630438cc2cb53bcfd829b9e70e697",
   "huella": "bb941c5b0f0192372f559fb1af17d77695cfc99a509538463c204f170b9bad58",
-  "novedades": "Arregla que en un mundo nuevo sin ningún vehículo quedabas quieto para siempre si algo te volteaba, o al nadar, trepar o colgarte. Se puede jugar con alguien que tenga la 0.5.17 o la 0.5.17.1. Desde esas versiones se bajan unos 13 MB.",
+  "novedades": "La historia completa de El Tragaluz con ocho capítulos y misiones de los vecinos, el Otro Lado detrás del último faro, vecinos que hablan con voz, combate con golpes encadenados, menús nuevos y música en cada lugar. Son unos 550 MB. Para jugar juntos, todos tienen que actualizar.",
   "archivos": [
     {
       "nombre": "Archipielago.pck",
-      "bytes": 12949844,
-      "sha256": "0ea07cad99e26fa7c02c809e7cd55e60e448046893a06c9bcfb72c37b450b874"
+      "bytes": 13741460,
+      "sha256": "44bf4d5cacf606ef1eff98f960b1d543eeabfcf877862050894f0592f3d3fe84"
     },
     {
       "nombre": "Archipielago-2.pck",
-      "bytes": 84067664,
-      "sha256": "bd09d69baeb0e35edda61c4cf03de02c555e9b7e23a4b8a8a3912a6565c00551"
+      "bytes": 95993604,
+      "sha256": "c0d714e987167298c874fd0396ad46e9b711302e018fe454758bcf0072359194"
     },
     {
       "nombre": "Archipielago-3.pck",
-      "bytes": 87251988,
-      "sha256": "3e34e5a63445e14c42efe0032017d0c9e92e0a8b20804230e24ce9ff168ba87f"
+      "bytes": 87740092,
+      "sha256": "8e4753cfb17fdb79a78b367afe2f5fb748e48d2f15448102c8fa5ee173df451f"
     },
     {
       "nombre": "Archipielago-4.pck",
-      "bytes": 40217924,
-      "sha256": "c363d3a712d27650b533c65953e7cf12428a93c8d3754b7e8e50443adcfa944b"
+      "bytes": 84435360,
+      "sha256": "798d87cfde6f3582c9d2d77f3558412cbe510bd495b546402a5b5e25856121d9"
     },
     {
       "nombre": "Archipielago-5.pck",
-      "bytes": 77626724,
-      "sha256": "29fadb3ad21519779473f7f68ee042e747565192b9999117dc3aa3f8192f28ba"
+      "bytes": 78038984,
+      "sha256": "f3a150f19edb94d0b09c1f34d58be1963211f52504ddfbab0b626983abf59809"
     },
     {
       "nombre": "Archipielago-6.pck",
-      "bytes": 88726864,
-      "sha256": "a8ea4b8cde003c74eac27a6bed27328fabb47ab045202eea53803bcf706b0959"
+      "bytes": 95990296,
+      "sha256": "20bb02673dcabc0f90947561af285df4aa34e65f641f889f62d691b79c7bee8a"
     },
     {
       "nombre": "Archipielago-7.pck",
@@ -47,13 +47,13 @@
     },
     {
       "nombre": "Archipielago-9.pck",
-      "bytes": 76598688,
-      "sha256": "932d6c2cfd722094b73ae0ee013dca7b3503f771c6273548dffdb34eb1dbe5e4"
+      "bytes": 96374240,
+      "sha256": "24d426c8377ff4297d70e22c45d92587837258f95d3b4bfd727d4319cc3e2edb"
     }
   ],
   "servidor": {
-    "bytes": 82504108,
-    "sha256": "d79d52824fc3221376566bfd8574480b559468b59ff97c6cf3c9d12d75d0017d",
+    "bytes": 83546484,
+    "sha256": "6c5a0773bc1bd46761acd8e139e1103d768cde66e3c36bba428052c701316303",
     "motor": "4.8.0.stable+voxel-1.7"
   }
 }
