@@ -1,11 +1,11 @@
 {
   "formato": 2,
-  "version": "0.5.19",
+  "version": "0.5.20",
   "huella": "bb941c5b0f0192372f559fb1af17d77695cfc99a509538463c204f170b9bad58",
-  "novedades": "Dos jefes opcionales en el Otro Lado, la Polilla y el Leviatán, cuatro tipos nuevos de trabajo de los vecinos, un ataque nuevo del Tragaluz, la mochila y los cofres que se arrastran con el mouse, y la calidad Ultra, optativa y en prueba, que se prende en Ajustes y vale al volver a abrir el juego. Para jugar juntos, todos tienen que actualizar.",
+  "novedades": "Unos 270 lugares para descubrir, cuatro historias nuevas con 18 misiones, los ocho jefes más bravos después del final, pueblos vivos a toda hora, sonidos nuevos y más fluidez. Jugando por internet, un corte corto ya no saca al invitado. Para jugar juntos, todos tienen que actualizar.",
   "lista": {
-    "nombre": "lista-0.5.19.json",
-    "bytes": 184598,
-    "sha256": "6896b242356fe8b583e53f790d8b835b4533ffe28cdda272368bbf090f322bc8"
+    "nombre": "lista-0.5.20.json",
+    "bytes": 215237,
+    "sha256": "9d20cbc33397ef5702aa9dd86aa0eb94990d6f6b4949df7bae77bad99d09fced"
   }
 }
