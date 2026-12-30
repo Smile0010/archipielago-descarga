@@ -1,6 +1,6 @@
 # Archipiélago
 
-![Un dragón de fuego vuela sobre la costa de una isla](.github/captura.jpg)
+![Un dragón de fuego con su jinete vuela sobre un pueblo junto a la costa](.github/captura.jpg)
 
 Los faros del archipiélago están apagados y llegaste a la orilla sin nada. Juntá materiales, levantá tu casa y salí a recorrer una pradera, una costa hundida y un desierto de vidrio, a pie, en vehículos que armás vos o volando tu propio dragón.
 
