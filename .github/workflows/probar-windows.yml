@@ -50,6 +50,12 @@ jobs:
             if (-not $bien -or $x.ExitCode -ne 0 -or ($txt -match 'FALLA |SCRIPT ERROR|crash|No cargó Voxel')) { $malas++; $txt | Select-Object -Last 25 }
           }
           "pruebas con problemas: $malas"; if ($malas) { exit 1 }
+      - name: Cerrar el juego de golpe mientras guarda
+        continue-on-error: true
+        timeout-minutes: 12
+        run: |
+          curl.exe -sSL --retry 3 -o cortes.ps1 "https://raw.githubusercontent.com/$env:GITHUB_REPOSITORY/$env:GITHUB_SHA/.github/cortes_guardando.ps1"
+          pwsh -File cortes.ps1 -Juego "$PWD\juego\Archipielago\Archipielago.exe" -Veces 20
       - name: Abrir el juego con una partida vieja inventada
         if: always()
         run: |

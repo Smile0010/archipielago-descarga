@@ -1,10 +1,32 @@
-# Archipiélago: versión de prueba 0.5.20
+# Archipiélago: versión de prueba 0.5.21
 
 ### [Descargar para Windows](https://github.com/Smile0010/archipielago-descarga/archive/refs/heads/main.zip)
 
-El zip pesa unos 54 MB. La primera vez que abrís el juego baja lo demás, unos 1.060 MB, y necesita internet. Si se corta, sigue desde donde quedó. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
+El zip pesa unos 54 MB. La primera vez que abrís el juego baja lo demás, unos 1.120 MB, y necesita internet. Si se corta, sigue desde donde quedó. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
 
 Es una versión de prueba de un juego de supervivencia: una pradera, una costa hundida y un desierto de vidrio para recorrer, juntar materiales, fabricar, cocinar, domesticar criaturas y construir casas. Hay cofres, un kart y una balsa, máquinas para hacer caminos y pantalla dividida para dos. También tiene combate, un dungeon con su jefe, día y noche, criaturas nocturnas, tormentas, una guía de objetos y una pista para probar todos los vehículos, que se abre desde el menú.
+
+**Lo nuevo en la 0.5.21:**
+
+- **Misiones para dos:** tres misiones donde uno guía, uno alumbra y uno distrae. También se pueden hacer jugando solo.
+- **La historia se ve:** las 18 charlas importantes son escenas, con cámara, gestos y voces. Se pueden saltear.
+- **La historia sin trabas:** se corrigieron los pasos donde una misión podía quedar sin terminar, y los personajes se acuerdan de lo que hiciste.
+- **Los pueblos cambian con cada faro** que recuperás.
+- **Secretos en las grutas, los templos y las torres:** la misma trampa que te lastima es la que abre lo escondido. Hay un premio por isla: el Trébol de bronce, el Arnés del estibador y el Reloj de arena.
+- **122 lugares más para descubrir,** en las Cumbres, el fondo del mar y el Bosque Hondo, con vecinos que mandan a mirarlos.
+- **El mapa y el cuaderno** muestran los lugares y las misiones nuevas sin amontonarse.
+- **Los jefes bravos, más justos:** si caés tenés 12 segundos para volver antes de que la pelea empiece de nuevo, se cerraron huecos en las paredes por donde se salía de la sala, y el Tragaluz y el Farero avisan mejor y se curan menos.
+- **Tus mundos, a salvo:** un corte de luz o el disco lleno ya no rompen una partida. Si un archivo se daña, el juego sigue con la última copia sana y te lo avisa.
+- **Ajustes nuevos:** elegí las teclas y los botones, letra más grande, colores para daltonismo y apagar el temblor de la cámara.
+- **El juego ya no cambia tus ajustes solo:** si va lento te recomienda qué bajar. F9 lo aplica y F10 apaga los avisos.
+- **Las cintas de las máquinas** reparten bien en las uniones, y la hachadora, la segadora y la excavadora descargan en ellas.
+- **Lugares para quedar atrapado, corregidos:** el pie del Corazón, los techos a dos aguas y la gruta.
+- **Los pies no patinan** al caminar, y a los vehículos se sube pasando la pierna.
+- **Dragones y animales grandes** giran y se mueven de forma más creíble.
+- **La elección del final** espera a tu amigo si justo se le cortó internet, y compartir la partida no se frena con otra ventana adelante.
+- **Calidad Ultra:** más liviana, y ahora también en el Otro Lado, los interiores, el fuego y los vehículos. La lluvia moja lo de afuera.
+- **Lo que dicen los vecinos** se lee de cerca.
+- **Mundo nuevo:** los lugares se eligen detrás del cartel de entrada y no durante el primer medio minuto.
 
 **Lo nuevo en la 0.5.20:**
 
@@ -127,7 +149,7 @@ Es una versión de prueba de un juego de supervivencia: una pradera, una costa h
 - **La niebla del Pantano** se funde mejor con los árboles y ya no hace cortes ni puntitos.
 - **La barra de vida de los dragones** queda siempre arriba de la cabeza.
 
-Para jugar juntos, todos y el servidor tienen que tener la 0.5.20.
+Para jugar juntos, todos y el servidor tienen que tener la 0.5.21.
 
 **De la 0.5.13:**
 
@@ -171,7 +193,7 @@ Si tenés la 0.5.12.1 se bajan unos 250 MB, aunque el menú diga más. Las parti
 - La primera vez que se entra a cada faro el juego se puede trabar unos 2 o 3 segundos.
 - Estas versiones no se probaron en Windows antes de publicarlas. Si algo falla, contanos qué estabas haciendo.
 
-**Para actualizar:** abrí el juego y tocá **Actualizar**, arriba a la derecha del menú. Si tenés la 0.5.19 se bajan unos 180 MB, o todo el juego una sola vez si la 0.5.19 la instalaste desde el zip. Si tenés la 0.5.18 se bajan unos 510 MB. Si tenés la 0.5.17, primero pasa a la 0.5.18 y después te ofrece la 0.5.20: hay que tocar Actualizar dos veces. Si tenés una anterior hay que instalar de nuevo, una sola vez: bajá el zip de arriba y extraelo en una carpeta nueva. Los ajustes se conservan. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
+**Para actualizar:** abrí el juego y tocá **Actualizar**, arriba a la derecha del menú. Si tenés la 0.5.20 se bajan unos 40 MB, y si tenés una anterior, desde la 0.5.18, algo más. Si tenés la 0.5.17, primero pasa a la 0.5.18 y después te ofrece la 0.5.21: hay que tocar Actualizar dos veces. Si tenés una más vieja hay que instalar de nuevo, una sola vez: bajá el zip de arriba y extraelo en una carpeta nueva. Los ajustes se conservan. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
 
 **La primera vez que entrás a la isla** puede tardar varios segundos con el cartel "Entrando a la isla…". Es normal.
 
@@ -203,7 +225,7 @@ Para comprobar que los archivos son los originales, estos son sus SHA-256. En Po
 |---|---|
 | `Archipielago.exe` | `582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb` |
 | `libvoxel.windows.template_release.x86_64.dll` | `cff4fdefa8d3348860bc241ed9eb86f96d31c2e6e7da8a304c890ec018115bf0` |
-| `Archipielago.pck` | `507dfa558ebd10db1d6822fdbd94a0452ede529366827e23289177da633ccffd` |
+| `Archipielago.pck` | `9deaf2936d6e9115e06af9dc88312644956d89f7967e2a541fb5f0293bd8fa58` |
 
 El `.exe` es el oficial de Godot 4.8 para juegos exportados, sin cambios. El `.dll` es la biblioteca [Voxel Tools](https://github.com/Zylann/godot_voxel), que hace los túneles; su licencia está en `LICENCIA-Voxel.txt`.
 
