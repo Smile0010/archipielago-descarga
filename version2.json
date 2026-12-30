@@ -1,11 +1,11 @@
 {
   "formato": 2,
-  "version": "0.5.23",
+  "version": "0.5.24",
   "huella": "bb941c5b0f0192372f559fb1af17d77695cfc99a509538463c204f170b9bad58",
-  "novedades": "Manejar y volar en dragón se sienten mejor, guardia y golpe fuerte, visitas de los vecinos, modo foto, menús completos con joystick y mucho más.",
+  "novedades": "Tirolesas y postas, copias de los mundos, señas para jugar de a dos y pueblos que crecen. Arregla que se borraran los caminos al salir de tu partida.",
   "lista": {
-    "nombre": "lista-0.5.23.json",
-    "bytes": 328200,
-    "sha256": "65d0ae22763d7049b8dbbee2c6b2eb6d03e4f836a4557ffcb1d2b31e8b72fb79"
+    "nombre": "lista-0.5.24.json",
+    "bytes": 358925,
+    "sha256": "f3e2b5645258ce3e8ab751ca75e88c5045bd265036669d0af6efc7c9e198c105"
   }
 }
