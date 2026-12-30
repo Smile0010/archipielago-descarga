@@ -1,10 +1,27 @@
-# Archipiélago: versión de prueba 0.5.19
+# Archipiélago: versión de prueba 0.5.20
 
 ### [Descargar para Windows](https://github.com/Smile0010/archipielago-descarga/archive/refs/heads/main.zip)
 
-El zip pesa unos 54 MB. La primera vez que abrís el juego baja lo demás, unos 920 MB, y necesita internet. Si se corta, sigue desde donde quedó. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
+El zip pesa unos 54 MB. La primera vez que abrís el juego baja lo demás, unos 1.060 MB, y necesita internet. Si se corta, sigue desde donde quedó. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
 
 Es una versión de prueba de un juego de supervivencia: una pradera, una costa hundida y un desierto de vidrio para recorrer, juntar materiales, fabricar, cocinar, domesticar criaturas y construir casas. Hay cofres, un kart y una balsa, máquinas para hacer caminos y pantalla dividida para dos. También tiene combate, un dungeon con su jefe, día y noche, criaturas nocturnas, tormentas, una guía de objetos y una pista para probar todos los vehículos, que se abre desde el menú.
+
+**Lo nuevo en la 0.5.20:**
+
+- **Lugares para descubrir:** unos 270 repartidos por las tres islas: campamentos abandonados, botes varados, miradores, piedras que cantan. Y sucesos: una estrella que cae de noche, un benteveo que guía, restos en el mar.
+- **Cuatro historias secundarias nuevas:** la que dibuja dragones, la del reloj parado, el cocinero que no mira el mar y la que cuenta hasta mil. Son 18 misiones.
+- **Los ocho jefes, más bravos:** después del final vuelven con ataques nuevos, su propia música y un premio cada uno. Los llama Amanda.
+- **Después del final:** el mundo cambia según lo que hayan elegido con los faros, con noches distintas y misiones propias. Se puede viajar entre cuatro faros.
+- **La hoja de misiones** ordena las secundarias por cercanía y guarda las cumplidas aparte.
+- **Pueblos vivos a toda hora:** los vecinos toman mate, charlan, comen, trabajan la huerta, juegan, y uno cuida de noche.
+- **Arco y armas de fuego:** los tiros y las flechas se sienten y suenan según dónde pegan.
+- **Sonidos propios** para pisadas, muebles, materiales, fabricar y criaturas.
+- **Jugar por internet:** un corte corto ya no saca al invitado. Si es largo, el juego vuelve solo durante unos dos minutos, y mientras tanto nada lastima al personaje.
+- **Más fluido:** sombras más livianas y sin tirones al cruzar los pueblos.
+- **Calidad Ultra:** llega a las Cumbres, el Bosque Hondo, el Desierto, las casas, los faros y las ruinas.
+- **La barra:** se pueden mover y cambiar cosas adentro de la barra.
+- **Pantalla:** los avisos ya no tapan al personaje, y los textos de la guerra no se enciman.
+- **Las salpicaduras** no quedan grises a contraluz.
 
 **Lo nuevo en la 0.5.19:**
 
@@ -110,7 +127,7 @@ Es una versión de prueba de un juego de supervivencia: una pradera, una costa h
 - **La niebla del Pantano** se funde mejor con los árboles y ya no hace cortes ni puntitos.
 - **La barra de vida de los dragones** queda siempre arriba de la cabeza.
 
-Para jugar juntos, todos y el servidor tienen que tener la 0.5.19.
+Para jugar juntos, todos y el servidor tienen que tener la 0.5.20.
 
 **De la 0.5.13:**
 
@@ -154,7 +171,7 @@ Si tenés la 0.5.12.1 se bajan unos 250 MB, aunque el menú diga más. Las parti
 - La primera vez que se entra a cada faro el juego se puede trabar unos 2 o 3 segundos.
 - Estas versiones no se probaron en Windows antes de publicarlas. Si algo falla, contanos qué estabas haciendo.
 
-**Para actualizar:** abrí el juego y tocá **Actualizar**, arriba a la derecha del menú. Si tenés la 0.5.18 se bajan unos 370 MB. Si tenés la 0.5.17, primero pasa a la 0.5.18 y después te ofrece la 0.5.19: hay que tocar Actualizar dos veces. Si tenés una anterior hay que instalar de nuevo, una sola vez: bajá el zip de arriba y extraelo en una carpeta nueva. Los ajustes se conservan. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
+**Para actualizar:** abrí el juego y tocá **Actualizar**, arriba a la derecha del menú. Si tenés la 0.5.19 se bajan unos 180 MB, o todo el juego una sola vez si la 0.5.19 la instalaste desde el zip. Si tenés la 0.5.18 se bajan unos 510 MB. Si tenés la 0.5.17, primero pasa a la 0.5.18 y después te ofrece la 0.5.20: hay que tocar Actualizar dos veces. Si tenés una anterior hay que instalar de nuevo, una sola vez: bajá el zip de arriba y extraelo en una carpeta nueva. Los ajustes se conservan. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
 
 **La primera vez que entrás a la isla** puede tardar varios segundos con el cartel "Entrando a la isla…". Es normal.
 
@@ -186,7 +203,7 @@ Para comprobar que los archivos son los originales, estos son sus SHA-256. En Po
 |---|---|
 | `Archipielago.exe` | `582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb` |
 | `libvoxel.windows.template_release.x86_64.dll` | `cff4fdefa8d3348860bc241ed9eb86f96d31c2e6e7da8a304c890ec018115bf0` |
-| `Archipielago.pck` | `36a1b41d2b6af48291bee7215b6c75806490aa4fd14df69a178f97f37e2b84ee` |
+| `Archipielago.pck` | `507dfa558ebd10db1d6822fdbd94a0452ede529366827e23289177da633ccffd` |
 
 El `.exe` es el oficial de Godot 4.8 para juegos exportados, sin cambios. El `.dll` es la biblioteca [Voxel Tools](https://github.com/Zylann/godot_voxel), que hace los túneles; su licencia está en `LICENCIA-Voxel.txt`.
 
