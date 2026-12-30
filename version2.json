@@ -1,11 +1,11 @@
 {
   "formato": 2,
-  "version": "0.5.22",
+  "version": "0.5.23",
   "huella": "bb941c5b0f0192372f559fb1af17d77695cfc99a509538463c204f170b9bad58",
-  "novedades": "Levantar al compañero que cae, rueda de gestos entre ustedes, viajeros en los caminos, tienda de los vecinos con dibujos, 50 muebles nuevos, enemigos que pelean cada uno a su manera y catorce misiones con decisiones. Entrar a un mundo nuevo es más rápido. Para jugar juntos, todos tienen que actualizar.",
+  "novedades": "Manejar y volar en dragón se sienten mejor, guardia y golpe fuerte, visitas de los vecinos, modo foto, menús completos con joystick y mucho más.",
   "lista": {
-    "nombre": "lista-0.5.22.json",
-    "bytes": 284461,
-    "sha256": "7178448d963e301e55e86f6cafb5bcaf0cc56788714a8cb50365fd119b4b2f07"
+    "nombre": "lista-0.5.23.json",
+    "bytes": 328200,
+    "sha256": "65d0ae22763d7049b8dbbee2c6b2eb6d03e4f836a4557ffcb1d2b31e8b72fb79"
   }
 }
