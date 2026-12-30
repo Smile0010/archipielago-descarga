@@ -1,4 +1,4 @@
-ARCHIPIÉLAGO, VERSIÓN 0.5.21
+ARCHIPIÉLAGO, VERSIÓN 0.5.22
 
 Descomprimí toda la carpeta y abrí Archipielago.exe. Si Windows avisa que no
 conoce al autor, elegí "Más información" y "Ejecutar de todas formas".
@@ -10,7 +10,9 @@ partidas y los ajustes quedan como están.
 los cuatro mundos. Todos arrancan de cero: sin vehículos ni casas armadas.
 
 Para jugar con amigos en tu partida: "Jugar" y "Compartir con amigos por la red", o
-Esc y "Compartir partida". Ellos entran con "Entrar a la partida de un amigo".
+Esc y "Compartir partida". Copiá la invitación y mandásela.
+Ellos la copian, van a "Entrar a la partida de un amigo" y tocan "Pegar la invitación
+y entrar". Después les queda un botón para volver con vos sin pedirla de nuevo.
 
 Teclado: WASD mover, mouse mirar, Mayús correr, Espacio saltar, Ctrl deslizarte, C agacharte,
 E interactuar, R reparar vehículo, clic izquierdo golpear, clic derecho escanear, I mochila, M mapa,

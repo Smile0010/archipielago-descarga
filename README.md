@@ -1,10 +1,46 @@
-# Archipiélago: versión de prueba 0.5.21
+# Archipiélago: versión de prueba 0.5.22
 
 ### [Descargar para Windows](https://github.com/Smile0010/archipielago-descarga/archive/refs/heads/main.zip)
 
-El zip pesa unos 54 MB. La primera vez que abrís el juego baja lo demás, unos 1.120 MB, y necesita internet. Si se corta, sigue desde donde quedó. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
+El zip pesa unos 54 MB. La primera vez que abrís el juego baja lo demás, unos 1.220 MB, y necesita internet. Si se corta, sigue desde donde quedó. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
 
 Es una versión de prueba de un juego de supervivencia: una pradera, una costa hundida y un desierto de vidrio para recorrer, juntar materiales, fabricar, cocinar, domesticar criaturas y construir casas. Hay cofres, un kart y una balsa, máquinas para hacer caminos y pantalla dividida para dos. También tiene combate, un dungeon con su jefe, día y noche, criaturas nocturnas, tormentas, una guía de objetos y una pista para probar todos los vehículos, que se abre desde el menú.
+
+**Lo nuevo en la 0.5.22:**
+
+- **Filtro en cada cinta:** usá una cinta y elegí qué objeto lleva. Para agarrar lo que pasa, X en esa pantalla (antes E agarraba directo).
+- **Viajeros en el camino:** desde el primer faro encontrás gente que necesita una mano: los atacan, se les rompió el carro o se torcieron el tobillo. Cada uno que llega queda anotado en la entrada del pueblo.
+- **Peces de leyenda** que se sacan de a dos, y **mapas del tesoro en dos mitades,** una para cada uno. Hay una hoja nueva de Récords.
+- **Fabricar y construir con menos pasos:** recetas favoritas, qué te falta y por qué algo no se puede poner.
+- **Cada enemigo pelea distinto:** se reparten los papeles, avisan antes de atacar y cada uno tiene una debilidad para descubrir.
+- **Dragones y animales con vida propia:** los salvajes cazan, comen y avisan antes de atacar, el tuyo reacciona a la gente, y los animales toman agua y se avisan del peligro.
+- **Los pueblos se ven desde lejos:** de día por el humo y de noche por las ventanas prendidas.
+- **Cortes de internet:** el vehículo ya no sigue solo, y las misiones de a dos aguantan un corte justo al final.
+- **Calidad Ultra:** ahora también la gente, la ropa, las armaduras, los animales y los enemigos. Se mojan con la lluvia, y bajo techo quedan secos.
+- **El sonido se entiende mejor:** los avisos de peligro siempre se oyen, y la música baja cuando alguien habla.
+- **Al construir,** el martillo pega en la pieza que pusiste.
+- **Levantar al que cae:** si a uno se le termina la vida y el otro está cerca, queda 30 segundos en el piso. El otro mantiene usar y lo levanta de la mano.
+- **Gestos entre ustedes:** mantené saludar y se abre una rueda para señalar, festejar, bailar, sentarse o chocar los cinco.
+- **Catorce misiones secundarias con decisiones** que después se notan, pistas puestas en el mundo, cartas en los viajes largos y un repaso de dónde habían quedado si pasaron días sin jugar.
+- **Los pueblos venden más** con cada faro prendido.
+- **Las charlas** muestran a los dos y la lista ya no los tapa.
+- **Las máquinas y cintas paradas** dicen por qué, y las cintas que sacan del mismo cofre se turnan.
+- **Tienda de los vecinos con dibujos:** elegís cuántos comprar, ves qué van a traer con el próximo faro y podés recomprar lo que vendiste sin querer.
+- **Gente entre los pueblos:** viajeros, mercachifles con carro que te compran y venden en el camino, y pescadores con bote.
+- **Vehículos:** ninguno queda colgado en el aire, dado vuelta, encallado ni encajado entre rocas. Si el piloto se baja en vuelo, toma los mandos el que va al lado.
+- **Tres misiones para hacer con ellos en el lugar:** Nilo, Amanda y Ulises trabajan al lado tuyo.
+- **Cada lugar suena distinto:** ambientes propios, tormentas que se oyen venir y animales según la región.
+- **Los jugadores se mueven solos cuando no hacen nada.** Para saltear una escena ahora se mantiene G o B.
+- **Modelos nuevos de cerca:** armaduras, sillas y huevos de dragón, vetas, corales, incubadora, accesorios. Árboles y rocas escaneados también en Media y Alta.
+- **Ultra:** clima y cielo nuevos.
+- **Entrar a la partida de tu amigo con un botón:** el menú se acuerda de la última, se ve el avance y cada problema se explica con palabras.
+- **Entrar a un mundo nuevo es más rápido,** y en Alta y Ultra las cosas aparecen desde más lejos.
+- **Pelear de a dos:** los enemigos se reparten, dejan al que está en el piso y van por el otro, y los golpes entre dos suman.
+- **Dragones:** no se curan mientras volvés a subir, y si un golpe te tira al vacío se te abre el paracaídas.
+- **Cada región se reconoce de lejos:** faros que alumbran, una torre en la Ciudad hundida y un puesto en el Mirador.
+- **Casa propia:** 50 muebles y adornos nuevos, 16 cuadros y un lugar para los trofeos.
+- **Al caer** se ve quién te ganó, qué se cayó y dónde quedó la mochila, y para dónde ir a levantar al otro.
+- **Arreglos:** a los pumas que asaltan viajeros en el desierto ya se les puede pegar, y el tiempo del que está en el piso se frena si se le corta internet. El velero pide 40 maderas.
 
 **Lo nuevo en la 0.5.21:**
 
@@ -149,7 +185,7 @@ Es una versión de prueba de un juego de supervivencia: una pradera, una costa h
 - **La niebla del Pantano** se funde mejor con los árboles y ya no hace cortes ni puntitos.
 - **La barra de vida de los dragones** queda siempre arriba de la cabeza.
 
-Para jugar juntos, todos y el servidor tienen que tener la 0.5.21.
+Para jugar juntos, todos y el servidor tienen que tener la 0.5.22.
 
 **De la 0.5.13:**
 
@@ -193,7 +229,7 @@ Si tenés la 0.5.12.1 se bajan unos 250 MB, aunque el menú diga más. Las parti
 - La primera vez que se entra a cada faro el juego se puede trabar unos 2 o 3 segundos.
 - Estas versiones no se probaron en Windows antes de publicarlas. Si algo falla, contanos qué estabas haciendo.
 
-**Para actualizar:** abrí el juego y tocá **Actualizar**, arriba a la derecha del menú. Si tenés la 0.5.20 se bajan unos 40 MB, y si tenés una anterior, desde la 0.5.18, algo más. Si tenés la 0.5.17, primero pasa a la 0.5.18 y después te ofrece la 0.5.21: hay que tocar Actualizar dos veces. Si tenés una más vieja hay que instalar de nuevo, una sola vez: bajá el zip de arriba y extraelo en una carpeta nueva. Los ajustes se conservan. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
+**Para actualizar:** abrí el juego y tocá **Actualizar**, arriba a la derecha del menú. Si tenés la 0.5.21 se bajan unos 140 MB, y si tenés una anterior, desde la 0.5.18, algo más. Si tenés la 0.5.17, primero pasa a la 0.5.18 y después te ofrece la 0.5.22: hay que tocar Actualizar dos veces. Si tenés una más vieja hay que instalar de nuevo, una sola vez: bajá el zip de arriba y extraelo en una carpeta nueva. Los ajustes se conservan. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
 
 **La primera vez que entrás a la isla** puede tardar varios segundos con el cartel "Entrando a la isla…". Es normal.
 
@@ -225,7 +261,7 @@ Para comprobar que los archivos son los originales, estos son sus SHA-256. En Po
 |---|---|
 | `Archipielago.exe` | `582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb` |
 | `libvoxel.windows.template_release.x86_64.dll` | `cff4fdefa8d3348860bc241ed9eb86f96d31c2e6e7da8a304c890ec018115bf0` |
-| `Archipielago.pck` | `9deaf2936d6e9115e06af9dc88312644956d89f7967e2a541fb5f0293bd8fa58` |
+| `Archipielago.pck` | `b8f4de4490021b7ddb8aa3c0c267f773be700edd96e5ca143da7b8c260b7ea91` |
 
 El `.exe` es el oficial de Godot 4.8 para juegos exportados, sin cambios. El `.dll` es la biblioteca [Voxel Tools](https://github.com/Zylann/godot_voxel), que hace los túneles; su licencia está en `LICENCIA-Voxel.txt`.
 
