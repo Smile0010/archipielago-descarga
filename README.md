@@ -1,12 +1,34 @@
-# Archipiélago: versión de prueba 0.5.17.2
+# Archipiélago: versión de prueba 0.5.18
 
 ### [Descargar para Windows](https://github.com/Smile0010/archipielago-descarga/archive/refs/heads/main.zip)
 
-Son unos 557 MB. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
+Son unos 632 MB. Es un solo zip, con el juego en la carpeta `Archipielago`. GitHub no siempre muestra cuánto falta para terminar.
 
 Es una versión de prueba de un juego de supervivencia: una pradera, una costa hundida y un desierto de vidrio para recorrer, juntar materiales, fabricar, cocinar, domesticar criaturas y construir casas. Hay cofres, un kart y una balsa, máquinas para hacer caminos y pantalla dividida para dos. También tiene combate, un dungeon con su jefe, día y noche, criaturas nocturnas, tormentas, una guía de objetos y una pista para probar todos los vehículos, que se abre desde el menú.
 
-**La 0.5.17.2** arregla que, en un mundo nuevo sin ningún vehículo, quedabas quieto para siempre si algo te volteaba, o al nadar, trepar o colgarte. Si tenés la 0.5.17 o la 0.5.17.1 se bajan unos 13 MB, aunque el menú diga 571, y se puede jugar con alguien que las tenga.
+**Lo nuevo en la 0.5.18:**
+
+- **Los vecinos hablan:** dicen con voz lo que aparece escrito, 89 frases con una voz de hombre y otra de mujer. Lo que no está grabado sigue con murmullo.
+- **El menú con joystick:** la A elige y la B vuelve, y al cerrarlo el personaje ya no salta solo.
+- **Primeros pasos:** en un mundo nuevo, un cartel chico dice qué juntar para el hacha, el pico y la primera casa. Se va solo.
+- **La tuneladora:** ya no se tuerce contra la pared y cava con menos saltos.
+- **Los túneles:** tus mascotas te siguen adentro y salen con vos, y los enemigos que te persiguen también pueden entrar.
+- **La historia, El Tragaluz:** los ocho capítulos completos y misiones secundarias de cuatro vecinos con nombre. Se siguen en la pantalla, en el mapa y en la hoja nueva Misiones (tecla O). En una partida que ya tenía faros encendidos, eso cuenta como hecho y no da premio.
+- **Túneles, arreglos:** si morías en la boca de un túnel la mochila se perdía en la piedra; ya no. Lo encerrado queda a oscuras, y al entrar a la partida de un amigo no aparecen tus túneles.
+- **Más vecinos con historia:** otros cuatro personajes, con 25 misiones secundarias más.
+- **La cinemática:** al crear un mundo nuevo se ve cómo llegaste a la isla. Se saltea con Esc o Start, y despertás en la playa.
+- **El combate:** los golpes se encadenan, los enemigos reaccionan, te rodean y se turnan para atacar, y el joystick vibra (se apaga en Ajustes).
+- **La interfaz:** nuevo estilo de madera y pincel en todas las pantallas, letra más grande y textos que ya no se cortan ni se tapan, también en pantalla dividida.
+- **Música y sonidos:** cada lugar y cada jefe tiene su música, con ambientes propios y aves grabadas.
+- **El Otro Lado:** detrás de la puerta del último faro hay una zona nueva a oscuras, donde llevás la luz a cuestas, y al final está el Tragaluz.
+- **Túneles, más arreglos:** al bajarte de un vehículo adentro quedás en el túnel y no arriba de la montaña, la cámara no se sale marcha atrás y no hay franjas negras en las paredes.
+- **La noche larga:** en el capítulo 7 los pueblos se apagan y hay que cuidarles el fuego de las sombras. Después se puede volver al Otro Lado por la lente del Faro Alto.
+- **Remate:** el tercer golpe seguido pega un 25% más a las criaturas y les corta el ataque.
+- **Vida silvestre:** pájaros, peces, delfines y ballenas, zorros que cazan, y vecinos que corren a su casa cuando llueve.
+- **Las personas:** caras que hablan, parpadean y miran, y pelo y ropa que se mueven. Las criaturas y los dragones también tienen más gestos.
+- **Arreglos grandes:** en un mundo nuevo, nadar o caerse ya no te deja clavado. El jabalí y el Lobizón no quedan metidos adentro tuyo. En calidad Alta el mar ya no dibuja la silueta del fondo.
+
+**La 0.5.17.2** arregla que, en un mundo nuevo sin ningún vehículo, quedabas quieto para siempre si algo te volteaba, o al nadar, trepar o colgarte.
 
 **La 0.5.17.1** trae dos arreglos en los túneles y un ajuste en los mundos guardados. Al bajarte de un vehículo adentro de un túnel quedás en el túnel, y la cámara ya no se sale al ir marcha atrás.
 
@@ -74,7 +96,7 @@ Es una versión de prueba de un juego de supervivencia: una pradera, una costa h
 - **La niebla del Pantano** se funde mejor con los árboles y ya no hace cortes ni puntitos.
 - **La barra de vida de los dragones** queda siempre arriba de la cabeza.
 
-Para jugar juntos, todos y el servidor tienen que tener la 0.5.17.
+Para jugar juntos, todos y el servidor tienen que tener la 0.5.18.
 
 **De la 0.5.13:**
 
@@ -118,7 +140,7 @@ Si tenés la 0.5.12.1 se bajan unos 250 MB, aunque el menú diga más. Las parti
 - La primera vez que se entra a cada faro el juego se puede trabar unos 2 o 3 segundos.
 - Estas versiones no se probaron en Windows antes de publicarlas. Si algo falla, contanos qué estabas haciendo.
 
-**Para actualizar:** si tenés la 0.5.17 o la 0.5.17.1, abrí el juego y tocá **Actualizar a la versión 0.5.17.2**, arriba a la derecha del menú. Si tenés una anterior hay que instalar de nuevo, una sola vez, porque desde la 0.5.17 hay un archivo nuevo para los túneles: bajá el zip de arriba y extraelo en una carpeta nueva. Los ajustes se conservan. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
+**Para actualizar:** si tenés la 0.5.17 o una posterior, abrí el juego y tocá **Actualizar a la versión 0.5.18**, arriba a la derecha del menú. Se bajan unos 550 MB, aunque el menú diga 652. Si tenés una anterior hay que instalar de nuevo, una sola vez: bajá el zip de arriba y extraelo en una carpeta nueva. Los ajustes se conservan. Todos los que juegan juntos, y el servidor, tienen que pasar a la misma versión.
 
 **La primera vez que entrás a la isla** puede tardar varios segundos con el cartel "Entrando a la isla…". Es normal.
 
@@ -150,15 +172,15 @@ Para comprobar que los archivos son los originales, estos son sus SHA-256. En Po
 |---|---|
 | `Archipielago.exe` | `582330ed96d4981bc408e6db5cf2c46033c5e46c43254f229a6ab1ee1711f9eb` |
 | `libvoxel.windows.template_release.x86_64.dll` | `cff4fdefa8d3348860bc241ed9eb86f96d31c2e6e7da8a304c890ec018115bf0` |
-| `Archipielago.pck` | `0ea07cad99e26fa7c02c809e7cd55e60e448046893a06c9bcfb72c37b450b874` |
-| `Archipielago-2.pck` | `bd09d69baeb0e35edda61c4cf03de02c555e9b7e23a4b8a8a3912a6565c00551` |
-| `Archipielago-3.pck` | `3e34e5a63445e14c42efe0032017d0c9e92e0a8b20804230e24ce9ff168ba87f` |
-| `Archipielago-4.pck` | `c363d3a712d27650b533c65953e7cf12428a93c8d3754b7e8e50443adcfa944b` |
-| `Archipielago-5.pck` | `29fadb3ad21519779473f7f68ee042e747565192b9999117dc3aa3f8192f28ba` |
-| `Archipielago-6.pck` | `a8ea4b8cde003c74eac27a6bed27328fabb47ab045202eea53803bcf706b0959` |
+| `Archipielago.pck` | `44bf4d5cacf606ef1eff98f960b1d543eeabfcf877862050894f0592f3d3fe84` |
+| `Archipielago-2.pck` | `c0d714e987167298c874fd0396ad46e9b711302e018fe454758bcf0072359194` |
+| `Archipielago-3.pck` | `8e4753cfb17fdb79a78b367afe2f5fb748e48d2f15448102c8fa5ee173df451f` |
+| `Archipielago-4.pck` | `798d87cfde6f3582c9d2d77f3558412cbe510bd495b546402a5b5e25856121d9` |
+| `Archipielago-5.pck` | `f3a150f19edb94d0b09c1f34d58be1963211f52504ddfbab0b626983abf59809` |
+| `Archipielago-6.pck` | `20bb02673dcabc0f90947561af285df4aa34e65f641f889f62d691b79c7bee8a` |
 | `Archipielago-7.pck` | `f7e93fc82196a186bdffe873525d29dc718147d007d99255c7c53cec543614b4` |
 | `Archipielago-8.pck` | `c89d9caefe8c305e8e6433ebc3eb8a670e835c9914e5e9c1ff3f3d4ac2c63ad3` |
-| `Archipielago-9.pck` | `932d6c2cfd722094b73ae0ee013dca7b3503f771c6273548dffdb34eb1dbe5e4` |
+| `Archipielago-9.pck` | `24d426c8377ff4297d70e22c45d92587837258f95d3b4bfd727d4319cc3e2edb` |
 
 El `.exe` es el oficial de Godot 4.8 para juegos exportados, sin cambios. El `.dll` es la biblioteca [Voxel Tools](https://github.com/Zylann/godot_voxel), que hace los túneles; su licencia está en `LICENCIA-Voxel.txt`.
 
